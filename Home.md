@@ -1,3 +1,3 @@
 Welcome to the SPiRITROOT wiki!
 
-This wiki will going to be filled with the development information.
+Please update any information you found in reading or writing codes.
