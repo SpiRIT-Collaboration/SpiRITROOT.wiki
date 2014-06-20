@@ -6,4 +6,5 @@
    - [[Using ROOT geometry in native GEANT4]]
 - DigitizationTask
    - [[Gas properties]]
+   - [[Parameters]]
 - Reconstruction
