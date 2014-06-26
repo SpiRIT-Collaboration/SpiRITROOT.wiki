@@ -1,5 +1,6 @@
 [[Home]]
 - General
+   - [[How to use GitHub]]
    - [[Versions]]
    - [[Workflow of FAIRROOT]]
    - [[Data structure]]
