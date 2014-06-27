@@ -1,6 +1,8 @@
 [[Home]]
+- How to
+   - [[Use GitHub]]
+   - [[Add new classes]]
 - General
-   - [[How to use GitHub]]
    - [[Class references]]
    - [[Versions]]
    - [[Workflow of FAIRROOT]]
