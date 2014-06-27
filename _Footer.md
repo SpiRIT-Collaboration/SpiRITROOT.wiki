@@ -1,1 +1,1 @@
-<div width=100%' align='center'>SπRIT Collaboration<br><img src='https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xpf1/t31.0-8/10448693_724557847608796_149653978648927152_o.jpg' width='300px'></div>
+<div width=100%' align='center'>SπRIT Collaboration<br><img src='http://majimak.com/SPiRIT-logo.png' width='300px'></div>
