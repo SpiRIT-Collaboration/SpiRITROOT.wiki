@@ -1,7 +1,7 @@
 [[Home]]
 - How to
-   - [[Use GitHub]]
-   - [[Add new classes]]
+   - [Use GitHub](https://github.com/geniejhang/SPiRITROOT/wiki/How-to-use-GitHub)
+   - [Add new claases](https://github.com/geniejhang/SPiRITROOT/wiki/How-to-add-new-classes)
 - General
    - [[Class references]]
    - [[Versions]]
