@@ -1,0 +1,1 @@
+<div width='100%' align='center'><img src='http://majimak.com/SPiRIT-logo.png' width='300px'></div>
