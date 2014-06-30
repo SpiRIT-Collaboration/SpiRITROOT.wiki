@@ -1,17 +1,17 @@
 [[Home]]
 - How to
-   - [Use GitHub](https://github.com/geniejhang/SPiRITROOT/wiki/How-to-use-GitHub)
-   - [Add new classes](https://github.com/geniejhang/SPiRITROOT/wiki/How-to-add-new-classes)
+   - [Use GitHub](How-to-use-GitHub)
+   - [Add new classes](How-to-add-new-classes)
 - General
    - [[Class references]]
    - [[Versions]]
    - [[Workflow of FAIRROOT]]
    - [[Data structure]]
 - MC Generation
-   - [Task List]()
+   - [Task List](MC-Task-List)
 - Digitization
-   - [Task List]()
+   - [Task List](Digitization-Task-List)
    - [[Gas properties]]
    - [[Parameters]]
 - Reconstruction
-   - [Task List](ha)
+   - [Task List](Reconstruction-Task-List)
