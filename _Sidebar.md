@@ -8,7 +8,10 @@
    - [[Workflow of FAIRROOT]]
    - [[Data structure]]
 - MC Generation
-- DigitizationTask
+   - [Task List]()
+- Digitization
+   - [Task List]()
    - [[Gas properties]]
    - [[Parameters]]
 - Reconstruction
+   - [Task List](ha)
