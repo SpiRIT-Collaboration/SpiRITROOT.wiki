@@ -1,13 +1,14 @@
-* This note is written for specific use of our repository.
+### This note is written for specific use of our repository.
 
-***
-* How to clone the repository
+### How to clone the repository
 
 `git clone https://YOURID@github.com/geniejhang/SPiRITROOT.git SPiRITROOT`
 
 This will clone the repository to `SPiRITROOT` folder in your hard disk.
-***
-* Commit your progresses
+After done cloning, don't forget to change the committer to you.
+Inside the cloned directory, type <br> `git config user.name "YOUR NAME"` <br> and <br> `git config user.email "YOUR@EMA.IL"`
+
+### Commit your progresses
 
 Commit as many as you can and log of that progress as detailed as it can be.
 This will allow the others and especially **you** to track bugs when those are found.
@@ -22,16 +23,16 @@ After that,
 `git commit`
 
 That will lead you `vi` in which you can type the log. After writing up the log, type **:wq** to save the log and file changes to the local repository.
-***
-* Pull the changes by other collaborators from GitHub
+
+### Pull the changes by other collaborators from GitHub
 
 `git pull origin develop`
 
 This may occur conflicts if the same part of one file is modified by two or more people.
 In that case, you should manually resolve the conflicts by opening that file.
 After you resolved the conflicts, add it to the commit list and commit.
-***
-* Push the changed in local repository
+
+### Push the changed in local repository
 
 This is the most important part!
 
@@ -44,6 +45,7 @@ After you've done all the pulling and resolving job, type
 `git push origin develop`
 
 This will push your local repository to GitHub server so that everyone can download your progress.
+
 ***
 
 You can read the link below for detailed explanation.
@@ -53,4 +55,3 @@ http://rogerdudler.github.io/git-guide/index.html
 http://git-scm.com/book
 
 https://help.github.com
-***
