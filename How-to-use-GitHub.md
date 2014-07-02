@@ -32,6 +32,8 @@ This may occur conflicts if the same part of one file is modified by two or more
 In that case, you should manually resolve the conflicts by opening that file.
 After you resolved the conflicts, add it to the commit list and commit.
 
+After you pull from the repository, don't forget to recompile all the source codes. Go into the **build** directory in your cloned directory, type `cmake ../` and `make -j24`. This will make all your libraries updated.
+
 ### Push the changed in local repository
 
 This is the most important part!
