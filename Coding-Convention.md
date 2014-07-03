@@ -1,5 +1,5 @@
 1. All the newly added classes in SpiRITROOT framework must start with **ST**.
-   * ex) **ST**DecoderTask.cc, **ST**PSATask.cc
+   * ex) <strong>ST</strong>DecoderTask.cc, <strong>ST</strong>PSATask.cc
 
 1. All the newly added source files must have **cc** for their extension.
    * ex) STDecoderTask.**cc**, STPSATask.**cc**
