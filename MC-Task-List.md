@@ -1,6 +1,9 @@
 # Geometry
 
 * Add information and progress here
+* Here are the links which details the conventions used to define geometry and media
+* https://hades-wiki.gsi.de/foswiki/bin/view/Homepages/HadesGeomVolumeFormatIlseKoenig#History
+* http://fairroot.gsi.de/?q=book/export/html/30
 
 # Reading Generator Data
 
