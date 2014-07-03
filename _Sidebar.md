@@ -8,6 +8,7 @@
    - [[Versions]]
    - [[Workflow of FAIRROOT]]
    - [[Data structure]]
+   - [[Coding Convention]]
 - MC Generation
    - [Task List](MC-Task-List)
    - [[GEANT4 References]]
