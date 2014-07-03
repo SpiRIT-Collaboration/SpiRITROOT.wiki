@@ -9,3 +9,7 @@
 | Momentum (Sim input)| MeV/c      |
 | Momentum (GEANT)    | GeV/c      |
 | Energy              | MeV        |
+| Magnetic Field      | T          |
+| Electric Field      | V/cm       |
+| Temperature         | K          |
+| Pressure            | mbar       |
