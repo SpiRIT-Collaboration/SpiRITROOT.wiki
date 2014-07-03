@@ -38,7 +38,7 @@ After you pull from the repository, don't forget to recompile all the source cod
 
 This is the most important part!
 
-#### **Before you push your commits to GitHub, make sure that the compilation is done without any error otherwise make the added or modified files not compiled.**
+##### **Before you push your commits to GitHub, make sure that the compilation is done without any error otherwise make the added or modified files not compiled.**
 
 If someone pulled the changes from the remote repository in the morning and found out that it won't be compiled, that's quite frustrating.
 
