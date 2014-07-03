@@ -34,9 +34,13 @@ After you resolved the conflicts, add it to the commit list and commit.
 
 After you pull from the repository, don't forget to recompile all the source codes. Go into the **build** directory in your cloned directory, type `cmake ../` and `make -j24`. This will make all your libraries updated.
 
-### Push the changed in local repository
+### Push the changes in local repository
 
 This is the most important part!
+
+**Before you push your commits to GitHub, make sure that the compilation is done without any error otherwise make the added or modified files not compiled.**
+
+If someone pulled the changes from the remote repository in the morning and found out that it won't be compiled, that's quite frustrating.
 
 All the commits are stored in your **local repository**. So, at the end of the day or whenever you want to store the data to GitHub server, you have to push your repository to GitHub server.
 
