@@ -1,4 +1,9 @@
-1. **Please use ROOT data type like Int_t, Double_t**, etc. not the native C type like int, double, etc. Currently we're working on the same system. But for the future we might use each other's machine. At that time, this is a very rare case, the result might change because types are handled in different way in each system. In order to prevent this from happening, therefore, please use all the data types defined in ROOT.
+1. **Please use ROOT data type like**
+   * **Int_t, Double_t**, etc.
+
+   not the native C type like int, double, etc.
+
+   Currently we're working on the same system. But for the future we might use each other's machine. At that time, this is a very rare case, the result might change because types are handled in different way in each system. In order to prevent this from happening, therefore, please use all the data types defined in ROOT.
 
 1. All the newly added classes in SpiRITROOT framework must start with **ST**.
    * ex) <strong>ST</strong>DecoderTask.cc, <strong>ST</strong>PSATask.cc
