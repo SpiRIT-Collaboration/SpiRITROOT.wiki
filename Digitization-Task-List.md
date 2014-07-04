@@ -6,6 +6,7 @@
    1. attachment coefficient
    1. amplification factor by wires
    1. pad response
+   1. cluster size information
 
 # Clusterizer
 
