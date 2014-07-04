@@ -1,4 +1,13 @@
-* FairSoft
+## VPN Alternative
+
+If your connectivity to RIKEN over VPN is very very slow so that you're unable to work over it, please try to use VirtualBox with Scientific Linux 6.1. (the version installed in RIKEN server)
+   * Virtual Box
+      * https://www.virtualbox.org/wiki/Downloads
+   * Scientific Linux 6.1 (64bit)
+      * http://ftp1.scientificlinux.org/linux/scientific/6.1/x86_64/iso/
+      * I recommend everything version of ISO. It's quite big in size but it will reduce your frustrations.
+
+## FairSoft
    1. Clone FairSoft package repository from GitHub.
       * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/FairSoft.git fairsoft.source
    1. Go into **fairsoft.source** directory.
@@ -24,8 +33,8 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$SIMPATH/lib
 source $SIMPATH/bin/thisroot.sh
    ```
 
-* SpiRITROOT
-   1. Clone SpiRITROOT package repository from GitHub.
+## SπRITROOT
+   1. Clone SπRITROOT package repository from GitHub.
       * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/SPiRITROOT.git SpiRITROOT
    1. Make a build directory inside **SpiRITROOT** directory.
       * cd SpiRITROOT
@@ -37,4 +46,4 @@ source $SIMPATH/bin/thisroot.sh
       * make
    1. Source config.sh file in build folder.
       * source config.sh
-   1. The last command will load all the environmental variables of SpiRITROOT. If the compilation of the package will be done without an error, all the libraries are available in ROOT.
+   1. The last command will load all the environmental variables of SπRITROOT. If the compilation of the package will be done without an error, all the libraries are available in ROOT.
