@@ -15,6 +15,7 @@
    - [[GEANT4 References]]
 - Digitization
    - [Task List](Digitization-Task-List)
+   - [Clusterizer Task](Clusterizer-Task)
    - [[Gas properties]]
    - [[Parameters]]
 - Reconstruction
