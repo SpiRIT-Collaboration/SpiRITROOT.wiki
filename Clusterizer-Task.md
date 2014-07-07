@@ -1,6 +1,7 @@
 # Clusterizer Task
 
 * Using energy deposit at MC generation stage, generate cluster of electrons.
+* Output is STPrimaryCluster
 
 ## Steps
 1. Get all generated hits from MC
@@ -14,9 +15,9 @@
 1. Effective ionization energy
 1. Random cluster size
 
-## STPrimaryCluster Info (clusterization output)
+## STPrimaryCluster Info
 1. Charge [eV]
 1. Position [cm]
-1. Time (= MC generated time) [ns]
-1. Track ID (from MC)
-1. Hit ID (mother hit of cluster)
+1. Time (MC generated time) [ns]
+1. Track ID (MC TrackID)
+1. Hit ID (mother MC hit of cluster)
