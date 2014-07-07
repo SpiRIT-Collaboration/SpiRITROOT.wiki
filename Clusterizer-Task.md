@@ -1,0 +1,22 @@
+# Clusterizer Task
+
+* Using energy deposit at MC generation stage, generate cluster of electrons.
+
+## Steps
+1. Get all generated hits from MC
+1. In each hit, calculate the number of electrons to be produced
+   * [number of electron produced] = [Energy loss in hit] / [Effective ionization energy of gas] 
+1. Get Random cluster sizes and split electrons in to clusters.
+   * cluster size distribution is gas property(?).
+1. Store clusters with STPrimaryCluster.
+
+## Parameters called from STDigiPar
+1. Effective ionization energy
+1. Random cluster size
+
+## STPrimaryCluster Info (clusterization output)
+1. Charge [eV]
+1. Position [cm]
+1. Time (= MC generated time) [ns]
+1. Track ID (from MC)
+1. Hit ID (mother hit of cluster)
