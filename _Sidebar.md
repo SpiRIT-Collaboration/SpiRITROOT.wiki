@@ -15,8 +15,8 @@
    - [[GEANT4 References]]
 - Digitization
    - [Task List](Digitization-Task-List)
-   - [Clusterizer Task](Clusterizer-Task)
-   - [Drift Task](Drift-Task)
+      - [Clusterizer Task](Clusterizer-Task)
+      - [Drift Task](Drift-Task)
    - [[Gas properties]]
    - [[Parameters]]
 - Reconstruction
