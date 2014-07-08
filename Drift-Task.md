@@ -26,4 +26,4 @@
 |:------------------------:|:----------:|
 | x-position               | cm         |
 | z-position               | cm         |
-| Time (MC generated time+ drift time) | ns         |
+| Time (MC generated time + drift time) | ns         |
