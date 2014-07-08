@@ -20,7 +20,6 @@
 |:------------------------:|:----------:|
 | Charge                   | eV         |
 | Position                 | cm         |
-| Time                     | cm         |
 | Time (MC generated time) | ns         |
 | Track ID (MC TrackID)    | -          |
 | Hit ID (mother MC hit)   | -          |
