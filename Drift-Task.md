@@ -13,6 +13,8 @@
 1. For each electron in cluster, calculate the diffusion. Diffusion is gas properties.
 1. Store electrons as STDriftedElectron.
 
+* Attachment not applied yet.
+
 ## Parameters called from STDigiPar
 1. Drift velocity
 1. Attachment coefficient (not used yet)
