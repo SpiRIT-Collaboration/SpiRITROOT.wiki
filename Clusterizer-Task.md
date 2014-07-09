@@ -15,6 +15,9 @@
 1. Effective ionization energy
 1. Random cluster size
 
+## To add list
+1. Checking if two hit are in the same avalanche and same track
+
 ## STPrimaryCluster Info
 | Parameter                | Unit       |
 |:------------------------:|:----------:|
