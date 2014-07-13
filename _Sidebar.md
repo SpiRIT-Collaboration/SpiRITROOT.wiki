@@ -17,6 +17,7 @@
    - [Task List](Digitization-Task-List)
       - [Clusterizer Task](Clusterizer-Task)
       - [Drift Task](Drift-Task)
+      - [Avalanche Task](Avalanche-Task)
    - [[Gas properties]]
    - [[Parameters]]
 - Reconstruction
