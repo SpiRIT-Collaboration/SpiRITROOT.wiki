@@ -7,7 +7,25 @@ If your connectivity to RIKEN over VPN is very very slow so that you're unable t
       * http://ftp1.scientificlinux.org/linux/scientific/6.1/x86_64/iso/
       * I recommend everything version of ISO. It's quite big in size but it will reduce your frustrations.
 
+## Extra Packages
+These were a few extra packages that were required to be installed (on top of the everything iso) in order to install the full FairSoft.
+   * expat-devel
+   * libXpm-devel
+   * libXmu-devel
+There may have been one other. If you attempt to install FairSoft without installing these packages it will give you an error saying that you need to do so.
+
+The everything iso seems to want to install (and update) an older version of cmake than is used in the FairSoft install. In order to install FairSoft you need to update it by doing the following.
+   1. Download the latest version of cmake (2.8.12.2 worked for Mike's install).
+   2. Unpack the tar file that you downloaded.
+   3. Install the ncurses-devel package
+   4. Enter the cmake directory that you unpacked.
+   5. Configure cmake
+      * ./configure --prefix=/usr/local
+   6. Make and Make install
+      * make; make install
+
 ## FairSoft
+   (A quick note about the installation of ROOT. At different times Mike has been unable to download the ROOT source code tarball from the CERN website. This installation attempts to do this as part of its automatic installation process. If it gets stuck in a loop you will need to manually download the root_v5.34.13.source.tar.gz file and move it to the fairsoft.source/tools/ directory. Once the tarball is there, the installation can proceed like normal.)
    1. Clone FairSoft package repository from GitHub.
       * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/FairSoft.git fairsoft.source
    1. Go into **fairsoft.source** directory.
