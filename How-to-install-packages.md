@@ -12,6 +12,7 @@ These were a few extra packages that were required to be installed (on top of th
    * expat-devel
    * libXpm-devel
    * libXmu-devel
+
 There may have been one other. If you attempt to install FairSoft without installing these packages it will give you an error saying that you need to do so.
 
 The everything iso seems to want to install (and update) an older version of cmake than is used in the FairSoft install. In order to install FairSoft you need to update it by doing the following.
