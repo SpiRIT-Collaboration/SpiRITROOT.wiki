@@ -13,6 +13,7 @@
 - MC Generation
    - [Task List](MC-Task-List)
    - [[GEANT4 References]]
+   - [[Samurai Magnetic Field Maps]] 
 - Digitization
    - [Task List](Digitization-Task-List)
       - [Clusterizer Task](Clusterizer-Task)
