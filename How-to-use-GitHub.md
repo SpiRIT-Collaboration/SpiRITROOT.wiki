@@ -26,7 +26,7 @@ That will lead you `vi` in which you can type the log. After writing up the log,
 
 ### Pull the changes by other collaborators from GitHub
 
-`git pull origin develop`
+`git pull --rebase origin develop`
 
 This may occur conflicts if the same part of one file is modified by two or more people.
 In that case, you should manually resolve the conflicts by opening that file.
