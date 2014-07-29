@@ -1,1 +1,1 @@
-<div width=100%' align='center'>SπRIT Collaboration<br><img src='http://ribf.riken.jp/~genie/SPiRIT-logo.png' width='300px'></div>
+<div width=100%' align='center'>SπRIT Collaboration<br><img src="https://github.com/SpiRIT-Collaboration/SPiRITROOT/wiki/SpiRIT-logo.png" width='300px'></div>
