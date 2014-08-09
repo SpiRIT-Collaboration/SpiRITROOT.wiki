@@ -1,1 +1,3 @@
 * https://ribfana02.riken.jp/user/spirit/SpiRITROOT_wiki/STSystemManipulator.html
+   * Blue helix indicates a circling track and green line indicates cosmic track without magnetic field and both are moved from the target position to the origin as their vertex point.
+   * Orange and red tracks correspond to appropriately manipulated tracks so that we could use fopiroot's algorithm with minimal modification.
