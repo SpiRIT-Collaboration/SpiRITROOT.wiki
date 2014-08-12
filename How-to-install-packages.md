@@ -44,13 +44,13 @@ The everything iso seems to want to install (and update) an older version of cma
    1. ROOT5.34.13 version compiled and installed in FairSoft. Load the environment file of the ROOT. It is located in **/TYPE/YOUR/INSTALLATION/DIRECTORY**/bin/.
       * source **/TYPE/YOUR/INSTALLATION/DIRECTORY**/bin/thisroot.sh
    1. Adding the following lines will automatically load all that needed.
-   ```bash
-export SIMPATH=/TYPE/YOUR/INSTALLATION/DIRECTORY
-export PATH=$PATH:$SIMPATH/bin
-export MANPATH=$MANPATH:$SIMPATH/share
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$SIMPATH/lib
-source $SIMPATH/bin/thisroot.sh
-   ```
+
+        export SIMPATH=/TYPE/YOUR/INSTALLATION/DIRECTORY
+        export PATH=$PATH:$SIMPATH/bin
+        export MANPATH=$MANPATH:$SIMPATH/share
+        export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$SIMPATH/lib
+        source $SIMPATH/bin/thisroot.sh
+
 
 ## SπRITROOT
    1. Clone SπRITROOT package repository from GitHub.
