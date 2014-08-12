@@ -9,6 +9,7 @@ All installation is done in Scientific Linux 6.1
       * Download FairSoft dec13p1 OpenGL use patched version.
          * https://github.com/SpiRIT-Collaboration/FairSoft/archive/dec13p1_pOpenGL.tar.gz
       * Unarchive it.
+
             tar -xzf dec13p1_pOpenGL.tar.gz
       * Go into the unarchived directory.
 
