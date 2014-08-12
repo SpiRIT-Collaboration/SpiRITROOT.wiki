@@ -9,11 +9,13 @@ All installation is done in Scientific Linux 6.1
       * Download FairSoft dec13p1 OpenGL use patched version.
          * https://github.com/SpiRIT-Collaboration/FairSoft/archive/dec13p1_pOpenGL.tar.gz
       * Unarchive it.
-         * tar -xzf dec13p1_pOpenGL.tar.gz
+            tar -xzf dec13p1_pOpenGL.tar.gz
       * Go into the unarchived directory.
-         * cd FairSoft-dec13p1_pOpenGL
+
+            cd FairSoft-dec13p1_pOpenGL
       * Inside the unarchived folder, there’s configure.sh file in it. Run it.
-         * ./configure.sh
+
+            ./configure.sh
       * Then, it shows a menu to choose the environment of machine you’re using. Below are the options I selected.
          * 1 -> Enter [ 1) GCC (Linux, Solaris and Mac OSX) ]
          * 3 -> Enter [ 3) Optimize ]
