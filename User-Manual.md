@@ -5,6 +5,9 @@ All installation is done in Scientific Linux 6.1
          * expat-devel
          * libXpm-devel
          * libXmu-devel
+         * libXft-devel
+         * libGLU-devel
+ 
   3. Installation of FairSoft (dec13 OpenGL use patched)
       * Download FairSoft dec13p1 OpenGL use patched version.
          * https://github.com/SpiRIT-Collaboration/FairSoft/archive/dec13p1_pOpenGL.tar.gz
