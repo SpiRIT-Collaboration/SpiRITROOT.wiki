@@ -28,7 +28,7 @@ The everything iso seems to want to install (and update) an older version of cma
 ## FairSoft
    (A quick note about the installation of ROOT. At different times Mike has been unable to download the ROOT source code tarball from the CERN website. This installation attempts to do this as part of its automatic installation process. If it gets stuck in a loop you will need to manually download the root_v5.34.13.source.tar.gz file and move it to the fairsoft.source/tools/ directory. Once the tarball is there, the installation can proceed like normal.)
    1. Clone FairSoft package repository from GitHub.
-      * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/FairSoft.git fairsoft.source
+      * git clone -b spirit https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/FairSoft.jul14.git fairsoft.source
    1. Go into **fairsoft.source** directory.
       * cd fairsoft.source
    1. Inside the **fairsoft.source** folder, there’s **configure.sh** file in it. Run it.
