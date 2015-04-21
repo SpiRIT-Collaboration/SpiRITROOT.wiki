@@ -25,7 +25,7 @@ The everything iso seems to want to install (and update) an older version of cma
    6. Make and Make install
       * make; make install
 
-If you're using Scientific Linux 6.x, you have to install **devtoolset-3** to use gcc 4.9.1 which supports C++11. To do that, you must have root access permission.
+If you're using Scientific Linux 6.x, you have to install **devtoolset-2** to use gcc 4.8.2 which supports C++11. To do that, you must have root access permission.
    1. Login to root
    2. Download repository information for devtoolset-2 into /etc/yum.repos.d/
       * wget -O /etc/yum.repos.d/slc6-devtoolset.repo http://linuxsoft.cern.ch/cern/devtoolset/slc6-devtoolset.repo /etc/yum.repos.d/
