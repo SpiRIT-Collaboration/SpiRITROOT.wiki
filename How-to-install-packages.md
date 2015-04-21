@@ -25,6 +25,25 @@ The everything iso seems to want to install (and update) an older version of cma
    6. Make and Make install
       * make; make install
 
+If you're using Scientific Linux 6.x, you have to install **devtoolset-3** to use gcc 4.9.1 which supports C++11. To do that, you must have root access permission.
+   1. Login to root
+   2. Download repository information for devtoolset-3 into /etc/yum.repos.d/
+      * wget http://linuxsoft.cern.ch/cern/scl/slc6-scl.repo /etc/yum.repos.d/
+   3. Install devtoolset-3
+      * yum install devtoolset-3
+   4. Load environmental variables by typing below everytime you login to the computer or add the line in .bashrc
+      * source /opt/rh/devtoolset-3/enable
+
+If you're using OS X with Yosemite, the prerequisite is following
+   * Xcode
+   * CMake
+   * gfortran
+   * pkg-config
+   * clang-omp (for later use)
+
+After installing Xcode for the first time, you have to install command line tools by typing below in terminal.
+   * sudo xcode-select --install
+
 ## FairSoft
    (A quick note about the installation of ROOT. At different times Mike has been unable to download the ROOT source code tarball from the CERN website. This installation attempts to do this as part of its automatic installation process. If it gets stuck in a loop you will need to manually download the root_v5.34.13.source.tar.gz file and move it to the fairsoft.source/tools/ directory. Once the tarball is there, the installation can proceed like normal.)
    1. Clone FairSoft package repository from GitHub.
