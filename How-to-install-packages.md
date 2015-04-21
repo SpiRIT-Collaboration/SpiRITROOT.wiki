@@ -27,12 +27,12 @@ The everything iso seems to want to install (and update) an older version of cma
 
 If you're using Scientific Linux 6.x, you have to install **devtoolset-3** to use gcc 4.9.1 which supports C++11. To do that, you must have root access permission.
    1. Login to root
-   2. Download repository information for devtoolset-3 into /etc/yum.repos.d/
-      * wget http://linuxsoft.cern.ch/cern/scl/slc6-scl.repo /etc/yum.repos.d/
-   3. Install devtoolset-3
-      * yum install devtoolset-3
+   2. Download repository information for devtoolset-2 into /etc/yum.repos.d/
+      * wget -O /etc/yum.repos.d/slc6-devtoolset.repo http://linuxsoft.cern.ch/cern/devtoolset/slc6-devtoolset.repo /etc/yum.repos.d/
+   3. Install devtoolset-2
+      * yum install devtoolset-2
    4. Load environmental variables by typing below everytime you login to the computer or add the line in .bashrc
-      * source /opt/rh/devtoolset-3/enable
+      * source /opt/rh/devtoolset-2/enable
 
 If you're using OS X with Yosemite, the prerequisite is following
    * Xcode
