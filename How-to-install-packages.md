@@ -28,7 +28,7 @@ The everything iso seems to want to install (and update) an older version of cma
 If you're using Scientific Linux 6.x, you have to install **devtoolset-2** to use gcc 4.8.2 which supports C++11. To do that, you must have root access permission.
    1. Login to root
    2. Download repository information for devtoolset-2 into /etc/yum.repos.d/
-      * wget -O /etc/yum.repos.d/slc6-devtoolset.repo http://linuxsoft.cern.ch/cern/devtoolset/slc6-devtoolset.repo /etc/yum.repos.d/
+      * wget -O http://linuxsoft.cern.ch/cern/devtoolset/slc6-devtoolset.repo /etc/yum.repos.d/
    3. Install devtoolset-2
       * yum install devtoolset-2
    4. Load environmental variables by typing below everytime you login to the computer or add the line in .bashrc
@@ -39,36 +39,52 @@ If you're using OS X with Yosemite, the prerequisite is following
    * CMake
    * gfortran
    * pkg-config
-   * clang-omp (for later use)
+   * clang-omp (not required yet, just for later use)
 
-After installing Xcode for the first time, you have to install command line tools by typing below in terminal.
+After installing Xcode for the first time, you have to install the command line tools by typing the below in terminal.
    * sudo xcode-select --install
 
 ## FairSoft
-   (A quick note about the installation of ROOT. At different times Mike has been unable to download the ROOT source code tarball from the CERN website. This installation attempts to do this as part of its automatic installation process. If it gets stuck in a loop you will need to manually download the root_v5.34.13.source.tar.gz file and move it to the fairsoft.source/tools/ directory. Once the tarball is there, the installation can proceed like normal.)
+   (A quick note about the installation of ROOT. At different times Mike has been unable to download the ROOT source code tarball from the CERN website. This installation attempts to do this as part of its automatic installation process. If it gets stuck in a loop you will need to manually download the root_v5.34.25.source.tar.gz file and move it to the fairsoft.source/tools/ directory. Once the tarball is there, the installation can proceed like normal.)
    1. Clone FairSoft package repository from GitHub.
-      * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/FairSoft.dec14.git fairsoft.source
+      * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/FairSoft.git fairsoft.source
    1. Go into **fairsoft.source** directory.
-      * cd fairsoft.source
+      * cd FairSoft.source
    1. Inside the **fairsoft.source** folder, there’s **configure.sh** file in it. Run it.
       * ./configure.sh
    1. Then, it shows a menu to choose the environment of machine you’re using. Below are the options I selected.
-      * 1 -> Enter [ 1) GCC (Linux, Solaris and Mac OSX) ]
+      * for Linux or Mac without Yosemite: 1 -> Enter [ 1) GCC (Linux, older versions of Mac OSX) ]
+      * for Mac with Yosemite: 5 -> Enter [ 5) Clang (Mac OSX) ]
       * 3 -> Enter [ 3) Optimize ]
+      * 1 -> Enter [ 1) Yes ]
       * 2 -> Enter [ 2) Internet ]
+      * 1 -> Enter [ 1) Yes ]
       * **/ENTER/YOUR/INSTALLATION/DIRECTORY** -> Enter [ Installation directory ]
       * 2 -> Enter [ 2) Yes ]
-   1. Set the environment variable SIMPATH to the installation folder.
-      * export SIMPATH=**/TYPE/YOUR/INSTALLATION/DIRECTORY**
-   1. ROOT5.34.13 version compiled and installed in FairSoft. Load the environment file of the ROOT. It is located in **/TYPE/YOUR/INSTALLATION/DIRECTORY**/bin/.
-      * source **/TYPE/YOUR/INSTALLATION/DIRECTORY**/bin/thisroot.sh
-   1. Adding the following lines will automatically load all that needed.
+   1. Adding the following lines in ~/.bashrc ( ~/.bash_profile for Mac ) will automatically load all that needed.
 
         export SIMPATH=/TYPE/YOUR/INSTALLATION/DIRECTORY
         export PATH=$PATH:$SIMPATH/bin
         export MANPATH=$MANPATH:$SIMPATH/share
         export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$SIMPATH/lib
+        source $SIMPATH/share/Geant4-10.0.2/geant4make/geant4make.sh
         source $SIMPATH/bin/thisroot.sh
+
+## FairRoot
+   1. Clone FairRoot package repository from GitHub.
+      * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/FairRoot.git FairRoot.source
+   1. Make a build directory inside **FairRoot.source** directory
+      * cd FairRoot.source
+      * mkdir build
+   1. Go into the build directory and run cmake. Sometimes an error occurs saying that you're using different compiler from the compiler (cc or cxx or both) that you used for compiling FairSoft. In this case read the end of the log on screen carefully and set the same compiler when running cmake with the commands in the square brackets.
+      * cmake .. -DCMAKE_INSTALL_PREFIX=$PWD/../../FairRoot [-DCMAKE_CXX_COMPILER=TYPEHERE] [-DCMAKE_CC_COMPILER=TYPEHERE]
+   1. After done configuration with cmake, type make.
+      * make -j
+   1. If the make process ended without errors, install the libraries and headers.
+      * make install
+   1. Now you have the FairRoot folder in two directories up where you're current location. Add the following variable in ~/.bashrc ( ~/.bash_profile for Mac )
+      
+      export FAIRROOTPATH=/TYPE/YOUR/INSTALLATION/DIRECTORY/ENDIND/WITH/FairRoot
 
 
 ## SπRITROOT
@@ -77,11 +93,11 @@ After installing Xcode for the first time, you have to install command line tool
    1. Make a build directory inside **SpiRITROOT** directory.
       * cd SpiRITROOT
       * mkdir build
-   1. Go into the build directory and run cmake.
+   1. Go into the build directory and run cmake. You may encounter the same compiler error as in FairRoot case. Apply the same method in that case.
       * cd build
       * cmake ../
    1. After done configuration with cmake, type make.
-      * make
+      * make -j
    1. Source config.sh file in build folder.
       * source config.sh
    1. The last command will load all the environmental variables of SπRITROOT. If the compilation of the package will be done without an error, all the libraries are available in ROOT.
