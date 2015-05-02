@@ -79,7 +79,7 @@ After installing Xcode for the first time, you have to install the command line 
       * cd FairRoot.source
       * mkdir build
    1. Go into the build directory and run cmake. Sometimes an error occurs saying that you're using different compiler from the compiler (cc or cxx or both) that you used for compiling FairSoft. In this case read the end of the log on screen carefully and set the same compiler when running cmake with the commands in the square brackets.
-      * cmake .. -DCMAKE_INSTALL_PREFIX=$PWD/../../FairRoot [-DCMAKE_CXX_COMPILER=TYPEHERE] [-DCMAKE_CC_COMPILER=TYPEHERE]
+      * cmake .. -DCMAKE_INSTALL_PREFIX=$PWD/../../FairRoot [-DCMAKE_CXX_COMPILER=TYPEHERE] [-DCMAKE_C_COMPILER=TYPEHERE]
    1. After done configuration with cmake, type make.
       * make -j
    1. If the make process ended without errors, install the libraries and headers.
