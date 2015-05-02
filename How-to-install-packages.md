@@ -91,7 +91,7 @@ After installing Xcode for the first time, you have to install the command line 
 
 ## SπRITROOT
    1. Clone SπRITROOT package repository from GitHub.
-      * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/SPiRITROOT.git SpiRITROOT
+      * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/SpiRITROOT.git SpiRITROOT
    1. Make a build directory inside **SpiRITROOT** directory.
       * cd SpiRITROOT
       * mkdir build
