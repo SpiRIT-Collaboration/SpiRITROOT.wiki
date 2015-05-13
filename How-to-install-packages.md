@@ -9,6 +9,7 @@ If your connectivity to RIKEN over VPN is very very slow so that you're unable t
 
 ## Extra Packages
 These were a few extra packages that were required to be installed (on top of the everything iso) in order to install the full FairSoft.
+   * CMake
    * expat-devel
    * libXpm-devel
    * libXmu-devel
