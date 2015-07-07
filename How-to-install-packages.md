@@ -51,8 +51,8 @@ After installing Xcode for the first time, you have to install the command line 
       * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/FairSoft.git fairsoft.source
    1. Go into **fairsoft.source** directory.
       * cd FairSoft.source
-   1. We're going to use **Mar15p2** version of FairSoft. Checkout Mar15p2 tag.
-      * git checkout tags/Mar15p2
+   1. We're going to use **spirit** version of FairSoft. Don't do anything. **spirit** branch is default. You can check the current branch with status command.
+      * git status
    1. Inside the **fairsoft.source** folder, there’s **configure.sh** file in it. Run it.
       * ./configure.sh
    1. Then, it shows a menu to choose the environment of machine you’re using. Below are the options I selected.
