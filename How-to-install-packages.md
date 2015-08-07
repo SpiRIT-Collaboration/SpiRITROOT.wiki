@@ -56,21 +56,23 @@ After installing Xcode for the first time, you have to install the command line 
    1. Inside the **fairsoft.source** folder, there’s **configure.sh** file in it. Run it.
       * ./configure.sh
    1. Then, it shows a menu to choose the environment of machine you’re using. Below are the options I selected.
-      * for Linux or Mac without Yosemite: 1 -> Enter [ 1) GCC (Linux, older versions of Mac OSX) ]
-      * for Mac with Yosemite: 5 -> Enter [ 5) Clang (Mac OSX) ]
-      * 3 -> Enter [ 3) Optimize ]
-      * 1 -> Enter [ 1) Yes ]
-      * 2 -> Enter [ 2) Internet ]
-      * 1 -> Enter [ 1) Yes ]
+      * Compiler selection
+         * for Linux or Mac before Yosemite: 1 -> Enter [ 1) GCC (Linux, older versions of Mac OSX) ]
+         * for Mac after Yosemite: 5 -> Enter [ 5) Clang (Mac OSX) ]
+      * 3 -> Enter [ 3) Optimize ] (Debug information)
+      * 2 -> Enter [ 2) No ] (Question on ROOT version)
+      * 1 -> Enter [ 1) Yes ] (Simulation engine and event generator)
+      * 2 -> Enter [ 2) Internet ] (GEANT4 data file)
+      * 1 -> Enter [ 1) Yes ] (Python binding)
       * **/ENTER/YOUR/INSTALLATION/DIRECTORY** -> Enter [ Installation directory ]
-      * 2 -> Enter [ 2) Yes ]
+      * 2 -> Enter [ 2) Yes ] (Path confirmation)
    1. Adding the following lines in ~/.bashrc ( ~/.bash_profile for Mac ) will automatically load all that needed.
 
         export SIMPATH=/TYPE/YOUR/INSTALLATION/DIRECTORY
         export PATH=$PATH:$SIMPATH/bin
         export MANPATH=$MANPATH:$SIMPATH/share
         export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$SIMPATH/lib
-        source $SIMPATH/share/Geant4-10.0.2/geant4make/geant4make.sh
+        source $SIMPATH/share/Geant4-10.1.0/geant4make/geant4make.sh
         source $SIMPATH/bin/thisroot.sh
 
 ## FairRoot
