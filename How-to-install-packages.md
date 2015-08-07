@@ -59,13 +59,13 @@ After installing Xcode for the first time, you have to install the command line 
       * Compiler selection
          * for Linux or Mac before Yosemite: 1 -> Enter [ 1) GCC (Linux, older versions of Mac OSX) ]
          * for Mac after Yosemite: 5 -> Enter [ 5) Clang (Mac OSX) ]
-      * 3 -> Enter [ 3) Optimize ] (Debug information)
-      * 2 -> Enter [ 2) No ] (Question on ROOT version)
-      * 1 -> Enter [ 1) Yes ] (Simulation engine and event generator)
-      * 2 -> Enter [ 2) Internet ] (GEANT4 data file)
-      * 1 -> Enter [ 1) Yes ] (Python binding)
+      * 3 -> Enter \[ 3) Optimize ] (Debug information)
+      * 2 -> Enter \[ 2) No ] (Question on ROOT version)
+      * 1 -> Enter \[ 1) Yes ] (Simulation engine and event generator)
+      * 2 -> Enter \[ 2) Internet ] (GEANT4 data file)
+      * 1 -> Enter \[ 1) Yes ] (Python binding)
       * **/ENTER/YOUR/INSTALLATION/DIRECTORY** -> Enter [ Installation directory ]
-      * 2 -> Enter [ 2) Yes ] (Path confirmation)
+      * 2 -> Enter \[ 2) Yes ] (Path confirmation)
    1. Adding the following lines in ~/.bashrc ( ~/.bash_profile for Mac ) will automatically load all that needed.
 
         export SIMPATH=/TYPE/YOUR/INSTALLATION/DIRECTORY
