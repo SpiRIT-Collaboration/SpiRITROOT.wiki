@@ -89,7 +89,7 @@ After installing Xcode for the first time, you have to install the command line 
       * make install
    1. Now you have the FairRoot folder in two directories up where you're current location. Add the following variable in ~/.bashrc ( ~/.bash_profile for Mac )
       
-      export FAIRROOTPATH=/TYPE/YOUR/INSTALLATION/DIRECTORY/ENDIND/WITH/FairRoot
+         export FAIRROOTPATH=/TYPE/YOUR/INSTALLATION/DIRECTORY/ENDIND/WITH/FairRoot
 
 
 ## SπRITROOT
