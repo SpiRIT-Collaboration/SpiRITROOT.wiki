@@ -55,14 +55,14 @@
     - **_val_** : Value of transparency between 0 ~ 100.
 
 
-  + **_STEventDrawTask::SetRendering(STEveObject obj, Bool_t rnr, Double_t low-cut, Double_t high-cut)_** (see Rendering part below)
+  + **_STEventDrawTask::SetRendering(STEveObject obj, Bool_t rnr, Double_t low-cut, Double_t high-cut)_** (see [Rendering](#rendering) part below)
     - **_obj_** : One of kHit, kCluster, kClusterBox(box type cluster where size of box is sigma of cluster), kRiemann
     - **_rnr_** : kTRUE to render this object when event display is updated. kFALSE not to render.
     - **_low-cut_** : low cut threshold in ADC. low-cut = 0 by default.
     - **_high-cut_** : high cut threshold in ADC. high-cut = 10^(10) by default.
 
 
-  + **_STEventDrawTask::SetAttributes(STEveObject obj, Style_t style, Size_t size, Color_t Color)_** (see Attributes part below)
+  + **_STEventDrawTask::SetAttributes(STEveObject obj, Style_t style, Size_t size, Color_t Color)_** (see [Attributes](#attributes) part below)
     - **_obj_** : One of kHit, kCluster, kRiemann
     - **_style_** : Style of point.
     - **_size_** : Size of point.
@@ -74,6 +74,6 @@
 
 + **Simulation display:** For displaying simulation results such as MC or Digi, you may use FairRunAna::AddFreind(TString file_name) to add file. Object names are kMC and kDigi.
 
-+ **Rendering:** When you update event in GUI, the event display manager will only shows objects those have kTRUE value for rendering by Default. But this doesn't mean you cannot see objects those have kFALSE value for rendering. These ojects can be rendered inside the GUI by toggling the 'check-box'. It's also possible to hide objects by un-toggling the 'check-box'. Default option of rendering has effect when you update event.
++ **Rendering:** <a id="rendering"></a> When you update event in GUI, the event display manager will only shows objects those have kTRUE value for rendering by Default. But this doesn't mean you cannot see objects those have kFALSE value for rendering. These ojects can be rendered inside the GUI by toggling the 'check-box'. It's also possible to hide objects by un-toggling the 'check-box'. Default option of rendering has effect when you update event.
 
-+ **Attribute:** You do not need any SetAttributes() lines for running macros. But use this if you want different visual of object. These attributes can also changed with GUI after running macro but it will return to default value one you update event.
++ **Attribute:** <a id="attributes"></a> You do not need any SetAttributes() lines for running macros. But use this if you want different visual of object. These attributes can also changed with GUI after running macro but it will return to default value one you update event.
