@@ -76,4 +76,5 @@
 
 + **Rendering:** <a id="rendering"></a> When you update event in GUI, the event display manager will only shows objects those have kTRUE value for rendering by Default. But this doesn't mean you cannot see objects those have kFALSE value for rendering. These ojects can be rendered inside the GUI by toggling the 'check-box'. It's also possible to hide objects by un-toggling the 'check-box'. Default option of rendering has effect when you update event.
 
-+ **Attribute:** <a id="attributes"></a> You do not need any SetAttributes() lines for running macros. But use this if you want different visual of object. These attributes can also changed with GUI after running macro but it will return to default value one you update event.
+ <a id="attributes"></a>
++ **Attribute:** You do not need any SetAttributes() lines for running macros. But use this if you want different visual of object. These attributes can also changed with GUI after running macro but it will return to default value one you update event.
