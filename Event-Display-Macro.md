@@ -62,7 +62,7 @@
     - **_high-cut_** : high cut threshold in ADC. high-cut = 10^(10) by default.
 
 
-  + **_STEventDrawTask::SetAttributes(STEveObject obj, Style_t style, Size_t size, Color_t Color)_** (see [Attributes](#attributes-) part below)
+  + **_STEventDrawTask::SetAttributes(STEveObject obj, Style_t style, Size_t size, Color_t Color)_** (see [Attributes](#attribute-) part below)
     - **_obj_** : One of kHit, kCluster, kRiemann
     - **_style_** : Style of point.
     - **_size_** : Size of point.
@@ -80,5 +80,5 @@ For displaying simulation results such as MC or Digi, you may use FairRunAna::Ad
 When you update event in GUI, the event display manager will only shows objects those have kTRUE value for rendering by Default. But this doesn't mean you cannot see objects those have kFALSE value for rendering. These ojects can be rendered inside the GUI by toggling the 'check-box'. It's also possible to hide objects by un-toggling the 'check-box'. Default option of rendering has effect when you update event.
 
 
-+ #####Attribute <a id="attributes"></a>
++ #####Attribute <a id="attribute"></a>
 You do not need any SetAttributes() lines for running macros. But use this if you want different visual of object. These attributes can also changed with GUI after running macro but it will return to default value one you update event.
