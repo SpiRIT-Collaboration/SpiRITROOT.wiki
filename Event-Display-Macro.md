@@ -41,7 +41,7 @@
       //eve -> SetAttributes(STEventDrawTask::kRiemann, kFullCircle, 1);
     
       eveMan -> AddTask(eve);
-      eveMan->Init();
+      eveMan -> Init();
     }
 
 ###Variables
