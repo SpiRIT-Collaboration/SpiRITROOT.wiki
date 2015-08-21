@@ -29,9 +29,5 @@
    - [[STSystemManipulator]]
    - [[Mapping]]
    - [Riemann Tracking Task](Riemann-Tracking-Task)
-      - [[ProximityHT]]
-      - [[HelixHT]]
-      - [[DipTT]]
-      - [[RiemannTT]]
 - Event Display
    - [Writting Macro](Event-Display-Macro)
