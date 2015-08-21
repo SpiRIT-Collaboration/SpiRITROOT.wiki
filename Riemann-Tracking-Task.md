@@ -29,10 +29,10 @@ For convenience, cluster will be denoted as hit.
     - proxCut  
     - zStretch    
 
-    Step of correlating is followed by  
+    Step:
 
     - Difference between 1)perpendicular distantce (of xz plane) from hit position to center of tracklet and 2)track radius is calculated. If this difference is smaller than helixCut, hit survives.
-    - Inside the ProxmityHT correlator, proxCut is redefined as _proxCut x (1 + (3 x TrackQuality))_. This definition has no physics meaning but just found to be good in this job. Difference between 1)position hits in track and 2)position of hit is calculated. The z-difference is redifined as _[z-difference]/zStretch_. If magnitude of difference is smaller than proxCut, the hit survives.
+    - Inside the ProxmityHT correlator, proxCut is scaled as _proxCut x (1 + (3 x TrackQuality))_. This definition has no physics meaning but just found to be good in this job. Difference between 1)position hits in track and 2)position of hit is calculated. The z-difference is scaled as _[z-difference]/zStretch_. If magnitude of difference is smaller than proxCut, the hit survives.
 
   1. **HexlixHT**
 
@@ -48,9 +48,26 @@ For convenience, cluster will be denoted as hit.
 
 #### Correlators
 
-  1. DipTT
+  1. **DipTT**
 
-  1. RiemannTT
+    This correlator compares parameters of two tracks. There are 3 cut parameters used in this correlator.
 
+    - dipCut
+    - helixCut
+    - proxCut
+
+    Step of correlating two tracklets (tracklet-1 and tracklet-2):
+
+    - Calculate the difference of dip angle between tracklet-1 and tracklet-2 is calculated. Defined scaling value to be _20./[number of hits in tracklet-2]_ where the value is limited between 3 and 0.7. If difference of dip angle is smaller than _dipCut x scaling_, the tracklet survives. This means larger the number of hits in tracklet-2, harder for tracklet to survive.
+    - Calculate the difference between the last hit of tracklet-1 and first hit of tracklet-2 (tracklet-2 is tailed by tracklet-1 geometrically). If the difference value is smaller than proxCut, the tracklet survives. At the end of this step scaling value is rescaled with difference value of hits: _scaling * [difference] / 30_.
+    - Lastly, pick last hit of tracklet-2 and perform the same correlation as HexlixHT correlator. If the perpendicular distance from hit to helix of tracklet-1 is smaller than _helixCut x scaling_ the tracklet survives.
+
+  1. **RiemannTT**
+
+    This correlator give cut to the fitted parameters from riemann sphere plane fitting when two tracklets are merged. There is only one parameter we can set.
+
+    - planeCut
+
+    Merge two tracklets temporary. Define scaling value to be _0.5 + (0.5 x sinDip)_ where sinDip is from merged tracklet. Calculated the RMS of merged tracklet. If RMS is smaller than _planeCut x scaling_
 
 ###Tracklet Fitting
