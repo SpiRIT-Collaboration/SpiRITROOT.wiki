@@ -70,4 +70,6 @@ For convenience, cluster will be denoted as hit.
 
     Merge two tracklets temporary. Define scaling value to be _0.5 + (0.5 x sinDip)_ where sinDip is from merged tracklet. Calculated the RMS of merged tracklet. If RMS is smaller than _planeCut x scaling_.
 
+---
+
 ###Tracklet Fitting
