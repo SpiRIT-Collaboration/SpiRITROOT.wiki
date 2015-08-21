@@ -10,6 +10,11 @@ For convenience, cluster will be denoted as hit.
 
 ### Riemann track.
 
+- trackQuality
+- RMS
+- dipAngle
+- sinDip
+
 ---
 
 ### Building Tracklets
@@ -72,4 +77,7 @@ For convenience, cluster will be denoted as hit.
 
 ---
 
-###Tracklet Fitting
+###Fitting
+
+####Plane fit
+####Linear fit
