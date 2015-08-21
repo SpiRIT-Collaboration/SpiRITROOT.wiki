@@ -10,9 +10,7 @@
    1. global time - elapsed time from the collision
    1. deposited charge on each pad
 
-# Riemann Tracking
-
-* Add information here
+# [Riemann Tracking](Riemann-Tracking-Task)
 
 # Kalman Tracking
 
