@@ -6,27 +6,28 @@ Riemann tracking is performed in 2 big steps. **Building tracklets** and **mergi
 
 For convenience, cluster will be denoted as hit.
 
----
 
-### Riemann track.
+
+## Riemann track.
 
 - trackQuality
 - RMS
 - dipAngle
 - sinDip
 
----
 
-### Building Tracklets
+
+## Building Tracklets
 
 #### Steps
-  1. Sort hits in **y** **r** and **Φ** each time building is started.
-  2. Loop over sorted hits and compare with tracklets.
-  3. Correlators are used each time clusters and tracklets are compared.
-  4. If correlator is satisfied, hit is merged into tracklet. If not satisfied, new tracklet is created.
+  1. Sort hits in **y** **r** and **φ** each time building is started.
+  1. Loop over sorted hits and compare with tracklets.
+  1. Correlators are used each time clusters and tracklets are compared.
+  1. If hit survives in correlator, it is merged into tracklet. If not, new tracklet is created.
+  1. Repeat above steps with unmerged cluster in different sorting.
 
 #### Correlators
-  1. **ProximityHT**  
+  1. **Proximity Hit-Track Correlator**  
 
     This correlator correlates proximity between hit and tracklet. There are three cut parameters we can choose.
 
@@ -37,9 +38,9 @@ For convenience, cluster will be denoted as hit.
     Step:
 
     - Difference between 1)perpendicular distantce (of xz plane) from hit position to center of tracklet and 2)track radius is calculated. If this difference is smaller than helixCut, hit survives.
-    - Inside the ProxmityHT correlator, proxCut is scaled as _proxCut x (1 + (3 x TrackQuality))_. This definition has no physics meanings. Difference between 1)position of hits track and 2)position of hit is calculated. The z-difference is scaled as _[z-difference]/zStretch_. If magnitude of difference is smaller than proxCut, the hit survives.
+    - Inside the correlator, proxCut is scaled as _proxCut x (1 + (3 x trackQuality))_. This definition has no physics meanings. Difference between 1)position of hits track and 2)position of hit is calculated. The z-difference is scaled as _[z-difference]/zStretch_. If magnitude of difference is smaller than proxCut, the hit survives.
 
-  1. **HexlixHT**
+  - **Hexlix Hit-Track Correlator**
 
     There is only one cut parameter in this correlator.
 
@@ -47,13 +48,13 @@ For convenience, cluster will be denoted as hit.
 
     This correlator calculates the distance from helix to the hit using newtons method. If distance is smaller than _hexlixCut x (2 - trackQuality)_ the hit survives and is added to the tracklet. This means better the trackQuality, harder for hit to be added to the tracklet.
 
----
+
 
 ###Merging Tracklets
 
 #### Correlators
 
-  1. **DipTT**
+  - **Dip Track-Track Correlator**
 
     This correlator compares parameters of two tracks. There are 3 cut parameters used in this correlator.
 
@@ -67,7 +68,7 @@ For convenience, cluster will be denoted as hit.
     - Calculate the difference between the last hit of tracklet-1 and first hit of tracklet-2 (tracklet-2 is tailed by tracklet-1 geometrically). If the difference value is smaller than proxCut, the tracklet survives. At the end of this step scaling value is rescaled with difference value of hits: _scaling * [difference] / 30_.
     - Lastly, pick last hit of tracklet-2 and perform the same correlation as HexlixHT correlator. If the perpendicular distance from hit to helix of tracklet-1 is smaller than _helixCut x scaling_ the tracklet survives.
 
-  1. **RiemannTT**
+  - **Riemann Track-Track Correlator**
 
     This correlator give cut to the fitted parameters from riemann sphere plane fitting when two tracklets are merged. There is only one parameter we can set.
 
