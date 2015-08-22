@@ -37,7 +37,7 @@ For convenience, cluster will be denoted as hit.
     Step:
 
     - Difference between 1)perpendicular distantce (of xz plane) from hit position to center of tracklet and 2)track radius is calculated. If this difference is smaller than helixCut, hit survives.
-    - Inside the ProxmityHT correlator, proxCut is scaled as _proxCut x (1 + (3 x TrackQuality))_. This definition has no physics meaning but just found to be good in this job. Difference between 1)position hits in track and 2)position of hit is calculated. The z-difference is scaled as _[z-difference]/zStretch_. If magnitude of difference is smaller than proxCut, the hit survives.
+    - Inside the ProxmityHT correlator, proxCut is scaled as _proxCut x (1 + (3 x TrackQuality))_. This definition has no physics meanings. Difference between 1)position of hits track and 2)position of hit is calculated. The z-difference is scaled as _[z-difference]/zStretch_. If magnitude of difference is smaller than proxCut, the hit survives.
 
   1. **HexlixHT**
 
