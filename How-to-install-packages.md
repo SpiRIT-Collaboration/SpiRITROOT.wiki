@@ -26,14 +26,23 @@ The everything iso seems to want to install (and update) an older version of cma
    6. Make and Make install
       * make; make install
 
-If you're using Scientific Linux 6.x, you have to install **devtoolset-2** to use gcc 4.8.2 which supports C++11. To do that, you must have root access permission.
+If you're using Scientific Linux 6.x, you have to install **devtoolset-2** to use gcc 4.8.2 which supports C++11 and **scl6** to install python 2.7 for python binding. To do that, you must have root access permission.
    1. Login to root
-   2. Download repository information for devtoolset-2 into /etc/yum.repos.d/
+   2. Download repository information for devtoolset-2 and scl6 into /etc/yum.repos.d/
       * wget -O http://linuxsoft.cern.ch/cern/devtoolset/slc6-devtoolset.repo /etc/yum.repos.d/
-   3. Install devtoolset-2
+      * wget -O http://linuxsoft.cern.ch/cern/scl/slc6-scl.repo /etc/yum.repos.d/
+   3. Install devtoolset-2 and python2.7
       * yum install devtoolset-2
+      * yum install python27
    4. Load environmental variables by typing below everytime you login to the computer or add the line in .bashrc
-      * source /opt/rh/devtoolset-2/enable
+      * source /opt/rh/devtoolset-2/tenable
+      * source /opt/rh/python27/enable
+
+In case of CentOS only repository information is different.
+   1. For gcc 4.8.2,
+      * wget http://people.centos.org/tru/devtools-2/devtools-2.repo -O /etc/yum.repos.d/devtools-2.repo
+   2. For python 2.7,
+      * yum install centos-release-SCL
 
 If you're using OS X with Yosemite, the prerequisite is following
    * Xcode
