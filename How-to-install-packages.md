@@ -8,6 +8,7 @@ If your connectivity to RIKEN over VPN is very very slow so that you're unable t
       * I recommend everything version of ISO. It's quite big in size but it will reduce your frustrations.
 
 ## Extra Packages
+### Redhat (Scientific Linux, fedora, CentOS)
 These were a few extra packages that were required to be installed (on top of the everything iso) in order to install the full FairSoft.
    * CMake
    * expat-devel
@@ -44,7 +45,24 @@ In case of CentOS only repository information is different.
    2. For python 2.7,
       * yum install centos-release-SCL
 
-If you're using OS X with Yosemite, the prerequisite is following
+
+### Ubuntu (14.04.03 or later)
+   * cmake
+   * libexpat1-dev
+   * libxpm-dev
+   * libxmu-dev
+   * git
+   * libgl1-mesa-dev
+   * libcurl4-openssl-dev
+   * gfortran
+   * libxft-dev
+   * libglu1-mesa-dev
+   * subversion
+   * python-dev
+   * libbz2-dev
+
+### OSX (Yosemite or later)
+The prerequisite is following
    * Xcode
    * CMake
    * gfortran
