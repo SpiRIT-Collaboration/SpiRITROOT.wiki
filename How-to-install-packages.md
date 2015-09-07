@@ -62,12 +62,14 @@ In case of CentOS only repository information is different.
    * libbz2-dev
 
 ### OSX (Yosemite or later)
-The prerequisite is following
+The prerequisite is following:
    * Xcode
    * CMake
    * gfortran
    * pkg-config
    * clang-omp (not required yet, just for later use)
+
+It is recommended to install those packages using [Homebrew](http://brew.sh).
 
 After installing Xcode for the first time, you have to install the command line tools by typing the below in terminal.
    * sudo xcode-select --install
