@@ -54,7 +54,7 @@
 
 
 + #####Geometry
-If geometry file does not exist, event display will not work. Geometry can be created by running macro, [SpiRITROOT/geometry/geomSpiRIT.C](SpiRITROOT/geometry/geomSpiRIT.C). There are two files created from this macro, one containing 'top' volume of TGeoManager(geomSpiRIT.root), and the other containing TGeoManager itself(geomSpiRIT.man.root). You should use the latter one. 
+If geometry file does not exist, event display will not work. Geometry can be created by running macro, [SpiRITROOT/geometry/geomSpiRIT.C](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/geometry/geomSpiRIT.C). There are two files created from this macro, one containing 'top' volume of TGeoManager(geomSpiRIT.root), and the other containing TGeoManager itself(geomSpiRIT.man.root). You should use the latter one. 
 
 + #####Simulation display
 For displaying simulation results such as MC or Digi, you may use FairRunAna::AddFreind(TString file_name) to add file. Object names are kMC and kDigi.
