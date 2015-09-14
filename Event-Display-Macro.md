@@ -30,7 +30,7 @@
 ###Methods for STEventDrawTask
 
 
-  + **_STEventDrawTask::SetObject(STEveObject obj, Bool_t set)_** (see [Set object](#setobject))
+  + **_STEventDrawTask::SetObject(STEveObject obj, Bool_t set)_** (see [Set object](#set-object))
     - **_obj_** : Event display object.
     - **_set_** : kTRUE to store this object when event display is updated. kFALSE not to store.
 
@@ -59,7 +59,7 @@ If geometry file does not exist, event display will not work. Geometry can be cr
 + #####Simulation display
 For displaying simulation results such as MC or Digi, you may use FairRunAna::AddFreind(TString file_name) to add file. Object names are kMC and kDigi.
 
-+ #####Set object<a id="setobject"></a>
++ #####Set object<a id="set-object"></a>
 By default, only the **hit** (for drawing event on pad-plane) and **Riemann track cluster** objects are stored when event is updated. This method is used because if you store all objects, event update speed slows down. To set store object, one should use STEventDrawTask::SetObject(). Note that this method is automatically called if STEventDrawTask::SetRendering() is used.
 
 + #####Rendering<a id="rendering"></a>
