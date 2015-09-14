@@ -2,7 +2,7 @@
 
 ---
 
-###List of event display object
+###List of event display objects
   + kMC
   + kDigi
   + kHit
@@ -19,7 +19,7 @@
 
 
   + **_STEventManager::SetClearColor(Color_t color)_** : Set background color of viewer.
-
+    - **_color_** : [Color!](https://root.cern.ch/root/html528/TColorWheel.html)
 
   + **_STEventManager::SetViwerPoint(Double_t hRotate, Double_t vRotate)_** : Set viewer point.
     - **_hRotate_** : Horizontal rotation angle.
