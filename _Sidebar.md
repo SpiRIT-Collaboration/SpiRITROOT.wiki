@@ -4,6 +4,7 @@
    - [Use GitHub](How-to-use-GitHub)
    - [Add new classes](How-to-add-new-classes)
    - [[Install packages|How-to-install-packages]]
+   - [Use quickViewer](How-to-use-quickViewer)
 - General
    - [[Unit]]
    - [[Class references]]
