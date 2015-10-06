@@ -14,6 +14,10 @@ These were a few extra packages that were required to be installed (on top of th
    * expat-devel
    * libXpm-devel
    * libXmu-devel
+   * autoconf
+   * automake
+   * libtool
+   * pkg-config
 
 There may have been one other. If you attempt to install FairSoft without installing these packages it will give you an error saying that you need to do so.
 
