@@ -18,6 +18,7 @@ These were a few extra packages that were required to be installed (on top of th
    * automake
    * libtool
    * pkg-config
+   * libxml2-dev
 
 There may have been one other. If you attempt to install FairSoft without installing these packages it will give you an error saying that you need to do so.
 
@@ -64,6 +65,7 @@ In case of CentOS only repository information is different.
    * subversion
    * python-dev
    * libbz2-dev
+   * libxml2-dev
 
 ### OSX (Yosemite or later)
 The prerequisite is following:
@@ -72,6 +74,7 @@ The prerequisite is following:
    * gfortran
    * pkg-config
    * clang-omp (not required yet, just for later use)
+   * automake, autoconf, libtool
 
 It is recommended to install those packages using [Homebrew](http://brew.sh).
 
