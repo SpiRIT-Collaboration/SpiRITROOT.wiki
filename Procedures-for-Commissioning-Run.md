@@ -1,9 +1,9 @@
 # Online Viewer: Procedure for Commissioning Run
+Preliminary wiki page how to load, reconstruct, and view TPC data from the Commissioning Run.
 
-Xyz
+NB: Basic working directory is: /ADD_PATH_TO/SpiRITROOT
 
-## A
-Xyz
-
-1. XYZ
-   * xyz
+## Create a list from COBOs data file
+Run the macro:
+./createList.sh #
+where # is the run number of interest. This will create a list of data file from each of the 12 COBOs.
