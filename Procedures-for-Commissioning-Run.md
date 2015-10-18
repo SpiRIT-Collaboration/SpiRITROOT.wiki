@@ -11,8 +11,15 @@ In ./macros/ run the macro:
 where # is the run number of interest. 
 This will create a list of data file from each of the 12 COBOs.
 
-## Partial reconstruction (PSATask)
-Open ./macros/run_reco.C
+## Partial reconstruction (Only PSATask)
+Open ./macros/run_reco.C and change the only two parameters:
+
+- name (= output file)
+- datafile (= input list of files)
+
+No path or formats for the files are needed as they are automatically setup. The two extra parameters "parameterFile" and "gainCalibData" are more important in the offline analysis, therefore, there is no need to modify them in the file. Here a screen of what the run_reco.C file looks like and what needs to be modified:
 
 ![](commissioning/reconstructionMacro.jpg)
+
+
 ![](commissioning/viewer.jpg)
