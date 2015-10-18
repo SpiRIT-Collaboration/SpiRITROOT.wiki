@@ -15,4 +15,3 @@ This will create a list of data file from each of the 12 COBOs.
 Open ./macros/run_reco.C
 
 ![](https://www.dropbox.com/s/holi9ujt0cv7iwp/run_reco_list.jpg?dl=0)
-
