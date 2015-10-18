@@ -26,3 +26,9 @@ No path or formats for the files are needed as they are automatically setup. The
 Open ./macros/run_eve.C and change the input parameter "name" matching the same of the run_reco.C macro. This is everything needed to be able to monitor (almost) in real time the SAMURAI TPC. The interactive GUI will look like:
  
 ![](commissioning/viewer.jpg)
+
+In the left bar, there are three interactive areas:
+
+- "Event": allows to skip to the next or previous event or simply update.
+- "Pad": gives information on the geometrical position of the pad hit.
+- "Time bucket Window": it controls the limits of the window for the time bucket distributions.
