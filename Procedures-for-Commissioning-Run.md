@@ -27,7 +27,7 @@ Open ./macros/run_eve.C and change the input parameter "name" matching the same 
  
 ![](commissioning/viewer.jpg)
 
-In the left bar, there are three interactive areas:
+In the left column, there are three interactive areas:
 
 - "Event": allows to skip to the next or previous event or simply update.
 - "Pad": gives information on the geometrical position of the pad hit.
