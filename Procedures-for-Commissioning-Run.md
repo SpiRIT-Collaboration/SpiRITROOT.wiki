@@ -4,7 +4,7 @@ Preliminary wiki page how to load, reconstruct, and view TPC data from the Commi
 NB: Basic working directory is: /ADD_PATH_TO/SpiRITROOT
 
 ## Create a list from COBOs data file
-Run the macro:
+In macros/ run the macro:
 
 ./createList.sh #
 
