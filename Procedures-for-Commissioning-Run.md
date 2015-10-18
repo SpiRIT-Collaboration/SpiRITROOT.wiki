@@ -21,5 +21,8 @@ No path or formats for the files are needed as they are automatically setup. The
 
 ![](commissioning/reconstructionMacro.jpg)
 
+## Online viewer
 
+Open ./macros/run_eve.C and change the input parameter "name" matching the same of the run_reco.C macro. This is everything needed to be able to monitor (almost) in real time the SAMURAI TPC. The interactive GUI will look like:
+ 
 ![](commissioning/viewer.jpg)
