@@ -11,7 +11,7 @@ In ./macros/ run the macro:
 where # is the run number of interest. 
 This will create a list of data file from each of the 12 COBOs.
 
-## Partial reconstruction (PSATask)
+## Partial reconstruction (Only PSATask)
 Open ./macros/run_reco.C
 
 ![](commissioning/reconstructionMacro.jpg)
