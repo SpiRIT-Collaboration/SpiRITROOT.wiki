@@ -1,6 +1,7 @@
 # Online Viewer: Procedure for Commissioning Run
 Wiki page how to load, reconstruct, and view TPC data from the Commissioning Run.
-Log into
+
+Log into (password is the usual)
 
 spirit@ribfana02.riken.jp
 
