@@ -35,4 +35,5 @@ In the left column, there are three interactive areas:
 
 To monitor the SAMURAI TPC and selected scalers eight windows are provided. In details:
 
-1) 
+1) 3D view of the TPC with raw hit trajectories
+2) 
