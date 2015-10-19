@@ -1,7 +1,16 @@
 # Online Viewer: Procedure for Commissioning Run
-Preliminary wiki page how to load, reconstruct, and view TPC data from the Commissioning Run.
+Wiki page how to load, reconstruct, and view TPC data from the Commissioning Run.
+Log into
 
-NB: Basic working directory is: /ADD_PATH_TO/SpiRITROOT
+spirit@ribfana02.riken.jp
+
+then into
+
+spirit@10.32.9.31 
+
+Access the working directory 
+
+cd /ADD_PATH_TO/SpiRITROOT
 
 ## Create a list from COBOs data file
 In ./macros/ run the macro:
