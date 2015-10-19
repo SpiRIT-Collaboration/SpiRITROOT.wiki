@@ -6,7 +6,7 @@ spirit@ribfana02.riken.jp
 
 then into
 
-spirit@10.32.9.31 
+spirit@10.32.9.31 (alias 'spana')
 
 Access the working directory 
 
