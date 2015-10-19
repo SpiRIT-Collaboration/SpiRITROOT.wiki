@@ -35,5 +35,18 @@ In the left column, there are three interactive areas:
 
 To monitor the SAMURAI TPC and selected scalers eight windows are provided. In details:
 
-1) 3D view of the TPC with raw hit trajectories
-2) 
+1) 3D view of the TPC with raw hit trajectories.
+
+2) Time bucket distribution for the a pad selected in panel 5. The range can be varies through the interactive section in the left column.
+
+3) Total number of hits for each event. The histogram is updated every time one skips to the next event.
+
+4) Drift time distribution. The histogram is updated every time one skips to the next event.
+
+5) 2D pad hit map. Each pad is clickable and the corresponding time bucket distribution is displayed in panel 2.
+
+6) 2D reacted beam profile. The tracks in the TPC are linearly fitted and the originating point in the target is extrapolated to profile the beam size.
+
+7) BeamVME scalers. Summary plot of the beam scalers. Each channel correspond to a section of the BigRIPS.
+
+8) Scaler values. For a selected channel, the scaler values are plotted.
