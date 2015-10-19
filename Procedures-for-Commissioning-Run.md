@@ -32,3 +32,7 @@ In the left column, there are three interactive areas:
 - "Event": allows to skip to the next or previous event or simply update.
 - "Pad": gives information on the geometrical position of the pad hit.
 - "Time bucket Window": it controls the limits of the window for the time bucket distribution.
+
+To monitor the SAMURAI TPC and selected scalers eight windows are provided. In details:
+
+1) 
