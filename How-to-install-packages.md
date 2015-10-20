@@ -134,7 +134,7 @@ After installing Xcode for the first time, you have to install the command line 
    1. Make a build directory inside **SpiRITROOT** directory.
       * cd SpiRITROOT
       * mkdir build
-   1. Go into the build directory and run cmake. You may encounter the same compiler error as in FairRoot case. Apply the same method in that case. Please set the command in square parentheses if you have any error message related to the compiler.
+   1. Go into the build directory and run cmake. You may encounter the same compiler error as in FairRoot case. Apply the same method in that case. Please set the command in square parentheses if you have any error message related to the compiler. For example, in most cases for Linux, you should type **g++** in **TYPEHERE** placeholder.
       * cd build
       * cmake ../ [-DCMAKE_CXX_COMPILER=TYPEHERE] [-DCMAKE_C_COMPILER=TYPEHERE]
    1. After done configuration with cmake, type make.
