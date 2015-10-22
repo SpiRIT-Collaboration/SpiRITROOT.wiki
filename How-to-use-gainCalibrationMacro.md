@@ -26,3 +26,10 @@ This macro generates gain calibration data using the pulser data.
 Opening the file shows you the setting part of the macro like below.
 
 ![](gainCalibrationMacro/createPulserList.png)
+
+1. OUTPUT
+   * Set the output file name. This should be ending with **txt**.
+1. VOLTAGES
+   * Voltage list separated by **space**. The order of this list should be the same as that of run number provided below.
+1. FIRST and SECOND
+   * The macro will scan the data folder from the **FIRST** number to the **SECOND** number increasing by 1. For example, if you set FIRST=0 and SECOND=4, it will generates 5 data points having run number 0, 1, 2, 3 and 4 and corresponding voltages are 5, 4, 3, 2 and 1, respectively.
