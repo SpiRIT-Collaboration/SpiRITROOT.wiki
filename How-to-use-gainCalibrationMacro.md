@@ -33,3 +33,23 @@ Opening the file shows you the setting part of the macro like below.
    * Voltage list separated by **space**. The order of this list should be the same as that of run number provided below.
 1. FIRST and SECOND
    * The macro will scan the data folder from the **FIRST** number to the **SECOND** number increasing by 1. For example, if you set FIRST=0 and SECOND=4, it will generates 5 data points having run number 0, 1, 2, 3 and 4 and corresponding voltages are 5, 4, 3, 2 and 1, respectively.
+
+# gainCalibrationCheck.C
+
+Data file for checking the calibration data is also created with the word **checking**
+ in between the output file name and its extension. For example, if you set the output file name as **test.root**, then the file for checking will be **test.checking.root**. 
+
+If you open the macro file, you'll see the configuration part as below.
+
+![](gainCalibrationMacro/gainCalibrationCheck.png)
+
+1. Calibration file
+   * Put the file name you set when generating calibration file.
+
+1. Calibration Checking file
+   * Put the checking file. If not set, detailed information is not shown when you click the pad on 2D map. To see this information, you should set the flag below to **kTRUE**.
+
+1. Flag for drawing 2D map.
+   * If this flag is set, it will show you 2D map of each fitting parameter. If the checking file is set, clicking on pad will show the details of fitting status. 
+
+## Demonstration
