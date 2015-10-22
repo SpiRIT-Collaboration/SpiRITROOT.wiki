@@ -53,3 +53,17 @@ If you open the macro file, you'll see the configuration part as below.
    * If this flag is set, it will show you 2D map of each fitting parameter. If the checking file is set, clicking on pad will show the details of fitting status. 
 
 ## Demonstration
+
+gainCalibrationCheck.C macro generates following figure.
+
+![](gainCalibrationMacro/parameters.png)
+
+If you set the 2D map flag, it will also show the following three figures.
+
+![](gainCalibrationMacro/parameterA.png)
+![](gainCalibrationMacro/parameterB.png)
+![](gainCalibrationMacro/parameterC.png)
+
+If you click on a pad, it will give you the following details.
+
+![](gainCalibrationMacro/pad_12_0_log.png)
