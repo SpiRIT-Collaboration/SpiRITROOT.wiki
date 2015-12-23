@@ -96,7 +96,7 @@ After installing Xcode for the first time, you have to install the command line 
          * for Linux or Mac before Yosemite: 1 -> Enter [ 1) GCC (Linux, older versions of Mac OSX) ]
          * for Mac after Yosemite: 5 -> Enter [ 5) Clang (Mac OSX) ]
       * 3 -> Enter \[ 3) Optimize ] (Debug information)
-      * 2 -> Enter \[ 2) No ] (Question on ROOT version)
+      * 2 -> Enter \[ 1) Yes ] (Question on ROOT version)
       * 1 -> Enter \[ 1) Yes ] (Simulation engine and event generator)
       * 2 -> Enter \[ 2) Internet ] (GEANT4 data file)
       * 1 -> Enter \[ 1) Yes ] (Python binding)
