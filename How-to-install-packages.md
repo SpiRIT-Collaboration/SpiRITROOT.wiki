@@ -114,6 +114,8 @@ After installing Xcode for the first time, you have to install the command line 
 ## FairRoot
    1. Clone FairRoot package repository from GitHub.
       * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/FairRoot.git FairRoot.source
+   1. Fetch v-15.07b tag from the repository.
+      * git fetch origin tags/v-15.07b
    1. Checkout the latest version of v-15.07
       * git checkout -b v-15.07b tags/v-15.07b
    1. Make a build directory inside **FairRoot.source** directory
