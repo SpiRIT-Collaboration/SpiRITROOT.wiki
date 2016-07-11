@@ -38,7 +38,7 @@ void run_reco_experiment
 |fUseMeta|If fUseMeta is set to true, meta data from fSupplePath is used to increase speed of reading raw data.|
 |fSupplePath|Path to meta data.|
 #### Comment about split number
-
+Split number is used when user wants to run reconstruction of "one physical RUN" in pieces. For example, if physical RUN has 10000 events, and user want to reconstruct 500 events for each reconstruction, fNumEventsInRun will be 10000 and fSplitNo will be number between 0 and 19.
 #### Input
 Input data is automatically created in by running createList.sh(creates list_[fRunNo].txt) when run_reco_experiment.C is executed. If the data is not found, check DATAPATH in createList.sh.
 #### How to run
