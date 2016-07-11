@@ -98,11 +98,17 @@ for (Int_t iEvent = 0; iEvent < tree -> GetEntries(); iEvent++) {
   tree -> GetEntry(iEvent);
 
   for (Int_t iTrack = 0; iTrack < trackArray -> GetEntries(); iTrack++) {
-    STTrack *track = trackArray -> At(iTrack);
+    STTrack *track = (STTrack *) trackArray -> At(iTrack);
     ...
   }
 }
 ```
 
 #### Parameters of STTrack
-See [STTrackCandidate.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STTrackCandidate.hh)
+STTrack basically contains Vertex on (target, KYOTO-(left,right), KATANA) plane, momentum, dE/dx array, etc.
+For example, momentum and mean of dE/dx can be called by
+```c++
+Double_t momentum = track -> GetP();
+Double_t dedx = track -> GetdEdxWithCut(0, 1);
+```
+See [STTrackCandidate.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STTrackCandidate.hh) for more.
