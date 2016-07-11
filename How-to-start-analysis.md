@@ -1,4 +1,4 @@
-# Setting environment
+# Setting Environment
 Read '[Use GitHub](How-to-use-GitHub)' and '[Install packages](How-to-install-packages)' briefly before using SpiRITROOT. After pulling, go into SpiRITROOT/macros/ and run spirit_configuration.py
 ```sh
 > ./spirit_configuration.py
