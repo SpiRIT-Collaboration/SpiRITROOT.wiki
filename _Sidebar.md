@@ -8,6 +8,7 @@
    - [Use gainCalibrationMacro](How-to-use-gainCalibrationMacro)
    - [Use pedestalMacro](How-to-use-pedestalMacro)
    - [Online Viewer](Procedures for Commissioning Run)
+   - [Start analysis](How-to-start-analysis)
 - General
    - [[Unit]]
    - [[Class references]]
@@ -29,8 +30,9 @@
    - [[Parameters]]
 - Reconstruction
    - [Task List](Reconstruction-Task-List)
-   - [[STSystemManipulator]]
    - [[Mapping]]
-   - [Riemann Tracking Task](Riemann-Tracking-Task)
 - Event Display
    - [Writting Macro](Event-Display-Macro)
+- Before Current Version
+   - [[STSystemManipulator]]
+   - [Riemann Tracking Task](Riemann-Tracking-Task)
