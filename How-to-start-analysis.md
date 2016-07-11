@@ -88,5 +88,5 @@ for (Int_t iEvent = 0; iEvent < tree -> GetEntries(); iEvent++) {
 }
 ```
 
-#### Example) Parameters from STTrack
+#### Parameters of STTrack
 [See STTrackCandidate.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STTrackCandidate.hh)
