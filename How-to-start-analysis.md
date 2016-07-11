@@ -109,7 +109,7 @@ for (Int_t iEvent = 0; iEvent < tree -> GetEntries(); iEvent++) {
   }
 }
 ```
-Note that more than one vertex can exist in one Event.
+Note that more than one vertex can exist in one event.
 
 #### STTrack
 STTrack contains momentum, dE/dx array, position on (target, KYOTO-(left,right), KATANA) plane, etc.
@@ -124,4 +124,4 @@ See [STTrackCandidate.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blo
 See [STVertex.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STVertex.hh).
 
 #### Contact
-JungWoo Lee (ejungwoo@nuclear.korea.ac.kr) for any question about this document.
+JungWoo Lee (ejungwoo@nuclear.korea.ac.kr)
