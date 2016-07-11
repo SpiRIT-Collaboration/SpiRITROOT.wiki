@@ -51,7 +51,7 @@ or with all the parameters
 ```sh
 > root 'run_reco_experiment.C(3000,10000,0,50,30,"ST.parameters.Commissioning_201604.par","",true,"/data/Q16264/rawdataSupplement")
 ```
-By default, only the STTrack is saved.
+By default, only the STTrack and STVertex are saved in the reconstruction file.
 
 # Reading Reconstructed Data
 
@@ -88,14 +88,20 @@ tree -> AddFile("...")
 tree -> AddFile("...")
 
 TClonesArray *trackArray = nullptr;
+TClonesArray *vertexArray = nullptr;
 tree -> SetBranchAddress("STTrack", &trackArray);
+tree -> SetBranchAddress("STVertex", &vertexArray);
 ```
 
-#### Example) Iterating over events and tracks
+#### Example) Iterating over events, tracks and vertices
 ```c++
-
 for (Int_t iEvent = 0; iEvent < tree -> GetEntries(); iEvent++) {
   tree -> GetEntry(iEvent);
+
+  for (Int_t iVertex = 0; iTrack < vertexArray -> GetEntries(); iVertex++) {
+    STVertex *vertex = (STVertex *) vertexArray -> At(iVertex);
+    ...
+  }
 
   for (Int_t iTrack = 0; iTrack < trackArray -> GetEntries(); iTrack++) {
     STTrack *track = (STTrack *) trackArray -> At(iTrack);
@@ -103,12 +109,19 @@ for (Int_t iEvent = 0; iEvent < tree -> GetEntries(); iEvent++) {
   }
 }
 ```
+Note that more than one vertex can exist in one Event.
 
-#### Parameters of STTrack
-STTrack basically contains Vertex on (target, KYOTO-(left,right), KATANA) plane, momentum, dE/dx array, etc.
+#### STTrack
+STTrack contains momentum, dE/dx array, position on (target, KYOTO-(left,right), KATANA) plane, etc.
 For example, momentum and mean of dE/dx can be called by
 ```c++
 Double_t momentum = track -> GetP();
 Double_t dedx = track -> GetdEdxWithCut(0, 1);
 ```
 See [STTrackCandidate.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STTrackCandidate.hh) for more.
+
+#### STVertex
+See [STVertex.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STVertex.hh).
+
+#### Contact
+JungWoo Lee (ejungwoo@nuclear.korea.ac.kr) for any question about this document.
