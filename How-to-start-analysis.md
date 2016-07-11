@@ -1,3 +1,11 @@
+# Setting environment
+Read '[Use GitHub](How-to-use-GitHub)' and '[Install packages](How-to-install-packages)' briefly before using SpiRITROOT. After pulling, go into SpiRITROOT/macros/ and run spirit_configuration.py
+```sh
+> ./spirit_configuration.py
+```
+Press [Enter] until the macro ends.
+This will build TPC geometry and data/ directory.
+
 # Running Reconstruction Macro
 
 #### Reconstruction macro
@@ -29,6 +37,8 @@ void run_reco_experiment
 |fPathToData|Path to output data. If fPathToData is "", path is automatically set to "SpiRITROOT/macros/data/". Make sure to put "/" at the end of the path.|
 |fUseMeta|If fUseMeta is set to true, meta data from fSupplePath is used to increase speed of reading raw data.|
 |fSupplePath|Path to meta data.|
+#### Comment about split number
+
 #### Input
 Input data is automatically created in by running createList.sh(creates list_[fRunNo].txt) when run_reco_experiment.C is executed. If the data is not found, check DATAPATH in createList.sh.
 #### How to run
