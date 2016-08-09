@@ -112,6 +112,6 @@ There are two types of clusters: stable and unstable clusters. Unstable clusters
 GetdEdxWithCut(low, high) will automatically cut out low and high portion among the dE/dx points and return the average of survived points. 
 
 For example let's assume we have 10 dE/dx points: {2, 3, 9, 4, 10, 5, 8, 7, 1, 6}.
-GetdEdxWithCut(0.1, 0.7) will cut out low 10x0.1 value points which is {1} and high 10x0.7 value points which are {8, 9, 10} and return average of {2, 3, 4, 5, 6, 7} which is 4.5.
+GetdEdxWithCut(0.1, 0.7) will cut out low 10 x 0.1 value points which is {1} and high 10 x 0.7 value points which are {8, 9, 10} and return average of {2, 3, 4, 5, 6, 7} which is 4.5.
 
 Track Length is sum of dx from stable clusters.
