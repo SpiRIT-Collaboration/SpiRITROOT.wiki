@@ -118,7 +118,7 @@ For example, momentum and mean of dE/dx can be called by
 Double_t momentum = track -> GetP();
 Double_t dedx = track -> GetdEdxWithCut(0, 1);
 ```
-See [STTrackCandidate.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STTrackCandidate.hh) for more.
+See [STTrack](About-STTrack) for more.
 
 #### STVertex
 See [STVertex.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STVertex.hh).
