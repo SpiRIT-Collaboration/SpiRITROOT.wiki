@@ -15,49 +15,46 @@ The p-value (by Chi2/NDF) will be compared among the fit to choose the most prob
 
 ### PID and mass
 + **Parameters**: fPID, fMass
-+ **Getter**: GetPID(), GetMass()
++ **Getter**: Int_t GetPID(), Double_t GetMass()
 PID of the most probable particle determined by GENFIT. Mass come from PID.
 
 ### Track Candidate Array (only in STTrack)
-+ **Parameter**: fTrackCandidateArray (std::vector<STTrackCandidate *>)
-+ **Getter**: GetTrackCandidateArray
++ **Parameter**: fTrackCandidateArray
++ **Getter**: std::vector<STTrackCandidate *> GetTrackCandidateArray
 Contain information of track fitting with all PID assumption. If the fitting fails with such PID, they will not be in the array.
 
 ### Parent-ID (only in STTrack)
 + **Parameter**: fParentID
-+ **Getter**: GetParentID()
++ **Getter**: Int_t GetParentID()
 
 If ParentID is 0, the track is from the reaction vertex. The reaction vertex can be found in STVertex.
 If track is from the reaction vertex, the track momentum and track vertex is set.
 
 ### Charge
 + **Parameter**: fCharge
-+ **Getter**: GetCharge()
++ **Getter**: Double_t GetCharge()
 
 Value of the charge is either -1, 1 or 0(if not determined). Charge of the particle is defined in the track finding stage. The track will be determined if it is going out as clock wise or anti-clock wise from the pre-found vertex in track finding stage. If the track is going out clock wise from the vertex, charge is set to 1. If it is anti-clockwise, charge is set to -1.
 
 ### Track Vertex (mm)
 + **Parameters**: fVx, fVy, fVz
-+ **Getter**: GetVertex()
++ **Getter**: TVector3 GetVertex()
 
 Track vertex gives the point of closest approach(POCA) to the reaction vertex. This is calculated from extrapolation of GENFIT track representation to the reaction vertex.
 
 ### Track Momentum (MeV/c)
 + **Parameters**: fPx, fPy, fPz
 + **Getter**:
-  - GetMomentum(): momentum victor
-  - GetP(): momentum value
-  - GetPt(): transversal (xy plane) momentum value
-  - GetPx()
-  - GetPy()
-  - GetPz()
+  - TVector3 GetMomentum(): momentum victor
+  - Double_t GetP(): momentum value
+  - Double_t GetPt(): transversal (xy plane) momentum value
 
 If track is from the reaction vertex, the track momentum becomes momentum at track vertex.
 If it is not from the reaction vertex, track momentum becomes momentum at the (either one of) end of track.
 
 ### Target Plane Vertex (sorry about the naming)
 + **Parameters**: fBeamVx, fBeamVy, fBeamVz
-+ **Getter**: GetTargetPlaneVertex()
++ **Getter**: TVector3 GetTargetPlaneVertex()
 
 Target plane vertex gives the extrapolation point on the target plane defined by 
 + reference point(0, -21.33, -0.89)
@@ -67,13 +64,13 @@ If extrapolation is not possible, the values are set to (-99999, -99999, -99999)
 
 ### Target Plane Momentum (sorry about the naming)
 + **Parameters**: fBeamMomx, fBeamMomy, fBeamMomz
-+ **Getter**: GetTargetPlaneMomentum()
++ **Getter**: TVector3 GetTargetPlaneMomentum()
 
 If target plane vertex is set, momentum is set to momentum at target plane vertex position. If not, the values are set to (-99999, -99999, -99999)
 
 ### Kyoto Left Hit
 + **Parameters**: fKyotoLx, fKyotoLy, fKyotoLz
-+ **Getter**: GetKyotoLHit()
++ **Getter**: TVector3 GetKyotoLHit()
 
 Kyoto left hit gives the extrapolation point on the koto left plane defined by
 + reference point(75.8, -21.33, 84.5);
@@ -83,7 +80,7 @@ If extrapolation is not possible, the values are set to (-99999, -99999, -99999)
 
 ### Kyoto Right Hit
 + **Parameters**: fKyotoRx, fKyotoRy, fKyotoRz
-+ **Getter**: GetKyotoRHit()
++ **Getter**: TVector3 GetKyotoRHit()
 
 Kyoto right hit gives the extrapolation point on the koto right plane defined by
 + reference point(-75.8, -21.33, 84.5)
@@ -93,7 +90,7 @@ If extrapolation is not possible, the values are set to (-99999, -99999, -99999)
 
 ### Katana Hit
 + **Parameters**: fKatanax, fKatanay, fKatanaz
-+ **Getter**: GetKatanaHit()
++ **Getter**: TVector3 GetKatanaHit()
 
 Katana hit gives the extrapolation point on the Katana plane defined by
 + reference point(-20, -21.33, 186.7)
@@ -101,5 +98,15 @@ Katana hit gives the extrapolation point on the Katana plane defined by
 
 If extrapolation is not possible, the values are set to (-99999, -99999, -99999).
 
-### dE/dx
-There are two types of clusters: stable and unstable clusters. Unstable clusters marks each end of piece of track, and stable clusters are in between two unstable clusters. Each stable clusters will make dE/dx point. dE is chosen to be charge of the cluster and dx is the distance between 1)half point between current cluster and previous cluster, and half point between current cluster and next cluster.
+### dE/dx and Track Length
++ **Parameter**: fdEdxArray, fTrackLength
++ **Getter**:
+  - std::vector<Double_t> GetdEdxArray()
+  - GetdEdxWithCut(Double_t low, Double_t high)
+  - Double_t GetTrackLength()
+
+There are two types of clusters: stable and unstable clusters. Unstable clusters marks each end of piece of track, and stable clusters are in between two unstable clusters. Each stable clusters will make dE/dx point. dE is chosen to be charge of the cluster and dx is the distance between 1)half point between current cluster and previous cluster, and half point between current cluster and next cluster. These dE/dx points are stored in STTrack as vector array.
+
+GetdEdxWithCut(low, high) will automatically cut out low and high portion among the dE/dx points and return the average of survived points.
+
+Track Length is sum of dx from stable clusters.
