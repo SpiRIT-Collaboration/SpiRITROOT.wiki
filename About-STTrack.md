@@ -11,7 +11,7 @@ When track is found, GENFIT will assume the particle to be one of
 + He3 (1000020030)
 
 where number in the braket is the Particle Data Group(PDG) code.
-The p-value (by Chi2/NDF) will be compared among the fit to choose the most probable PID and set STTrack. Track fitting result for other PID will be contained in Track Candidate Array of STTrack in form of STTrackCandidate.
+The p-value (by Chi2/NDF) will be compared among the fit to choose the most probable PID. STTrack will be set by most probable PID fit information. Track fitting result for all PID will be contained in Track Candidate Array of STTrack in form of STTrackCandidate.
 
 ### PID and mass
 + **Parameters**: fPID, fMass
@@ -102,4 +102,4 @@ Katana hit gives the extrapolation point on the Katana plane defined by
 If extrapolation is not possible, the values are set to (-99999, -99999, -99999).
 
 ### dE/dx
-There are two types of clusters: stable and unstable clusters. Unstable clusters marks each end of piece of track, and stable clusters are in between two unstable clusters.
+There are two types of clusters: stable and unstable clusters. Unstable clusters marks each end of piece of track, and stable clusters are in between two unstable clusters. Each stable clusters will make dE/dx point. dE is chosen to be charge of the cluster and dx is the distance between 1)half point between current cluster and previous cluster, and half point between current cluster and next cluster.
