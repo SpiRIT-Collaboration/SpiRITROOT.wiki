@@ -107,8 +107,11 @@ If extrapolation is not possible, the values are set to (-99999, -99999, -99999)
   - GetdEdxWithCut(Double_t low, Double_t high)
   - Double_t GetTrackLength()
 
-There are two types of clusters: stable and unstable clusters. Unstable clusters marks each end of piece of track, and stable clusters are in between two unstable clusters. Each stable clusters will make dE/dx point. dE is chosen to be charge of the cluster and dx is the distance between 1)half point between current cluster and previous cluster, and half point between current cluster and next cluster. These dE/dx points are stored in STTrack as vector array.
+There are two types of clusters: stable and unstable clusters. Unstable clusters marks each end of piece of track, and stable clusters are in between two unstable clusters. Each stable clusters will make dE/dx point. dE is chosen to be charge(sum of hit ADC values forming cluster) of the cluster and dx is the distance between 1)half point between current cluster and previous cluster, and 2)half point between current cluster and next cluster. These dE/dx points are stored in STTrack as vector array.
 
-GetdEdxWithCut(low, high) will automatically cut out low and high portion among the dE/dx points and return the average of survived points.
+GetdEdxWithCut(low, high) will automatically cut out low and high portion among the dE/dx points and return the average of survived points. 
+
+For example let's assume we have 10 dE/dx points: {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}.
+GetdEdxWithCut(0, 0.7) will cut out {8, 9, 10} and calculate average of {1, 2, 3, 4, 5, 6, 7} and return.
 
 Track Length is sum of dx from stable clusters.
