@@ -16,11 +16,13 @@ The p-value (by Chi2/NDF) will be compared among the fit to choose the most prob
 ### PID and mass
 + **Parameters**: fPID, fMass
 + **Getter**: Int_t GetPID(), Double_t GetMass()
+
 PID of the most probable particle determined by GENFIT. Mass come from PID.
 
 ### Track Candidate Array (only in STTrack)
 + **Parameter**: fTrackCandidateArray
 + **Getter**: std::vector<STTrackCandidate *> GetTrackCandidateArray
+
 Contain information of track fitting with all PID assumption. If the fitting fails with such PID, they will not be in the array.
 
 ### Parent-ID (only in STTrack)
