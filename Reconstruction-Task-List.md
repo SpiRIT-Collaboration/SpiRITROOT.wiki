@@ -14,5 +14,5 @@
 
 # GENFIT
 
-# Doxygen: 
+# Doxygen
    * https://ribfana02.riken.jp/user/spirit/genfit2/index.html
