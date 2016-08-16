@@ -17,9 +17,11 @@ All momentum units are [MeV/c].
   - bool IsNotFound()
   - bool IsFake()
 
-If the status is Matched, the MC track and reco track is matched. Both MC and reco information is set.  
-If status is NotFound, MC track is not matched with any reco tracks. Only the MC information is set.  
-If status is Fake, Reco track is fake track (or might be secondary track). Only the reco information is set.  
+| Status |  -  |
+|--------| --- |
+| Matched | MC track and reco track is matched. Both MC and reco information is set.  |
+| NotFound | MC track is not matched with any reco tracks. Only the MC information is set.  |
+| Fake | Reco track is fake track (or might be secondary track). Only the reco information is set.  |
 
 ### MC PDG, ID and momentum
 + **Parameters**:
@@ -42,7 +44,7 @@ ID coresponds to the position index in TClonesArray(PrimaryTrack).
   - TVector3 GetRecoMomentum()
 
 ID coresponds to the position index in TClonesArray(STTrack).
-
+ 
 ## Example macro for reading data
 ```c++
 TChain *tree = new TChain("cbmsim")
