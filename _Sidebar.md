@@ -11,7 +11,7 @@
 - Analysis
    - [Start analysis](How-to-start-analysis)
    - [STTrack](STTrack)
-   - [MC Truth](MCTruth)
+   - [MC Truth](MC-Truth)
 - General
    - [[Unit]]
    - [[Class references]]
