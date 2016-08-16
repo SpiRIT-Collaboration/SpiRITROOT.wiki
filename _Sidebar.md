@@ -9,7 +9,7 @@
    - [Use pedestalMacro](How-to-use-pedestalMacro)
    - [Online Viewer](Procedures for Commissioning Run)
 - Analysis
-   - [Start analysis](How-to-start-analysis)
+   - [Start Analysis](How-to-start-analysis)
    - [STTrack](STTrack)
    - [MC Truth](MC-Truth)
 - General
