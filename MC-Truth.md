@@ -7,11 +7,52 @@ _STMCTruthTask_ compare and match MC and reconstructed tracks. It simply compare
 _STMCRecoMatching_ is format of out put from _STMCTruthTask_. Each one of _STMCRecoMatching_ will have MC and reco IDs if they are matched. Only one of ID will be set if they are not matched.
 
 ### Matching Status
-+ **Parameter**: fStatus (enum STMatchingStatus { kNotSet, kMatch, kNotFound, kFake })
++ **Parameter**: 
+  - Name: fStatus
+  - Type: enum STMatchingStatus { kNotSet, kMatch, kNotFound, kFake }
 + **Getter**:
   - bool IsMatched()
   - bool IsNotFound()
   - bool IsFake()
-If the status is Matched, the MC track and reco track is matched. Both MC and reco information is set.
-If status is NotFound, MC track is not matched with any reco tracks. Only the MC information is set.
-If status is Fake, Reco track is fake track (or might be secondary track). Only the reco information is set.
+
+If the status is Matched, the MC track and reco track is matched. Both MC and reco information is set.  
+If status is NotFound, MC track is not matched with any reco tracks. Only the MC information is set.  
+If status is Fake, Reco track is fake track (or might be secondary track). Only the reco information is set.  
+
+### MC PDG, ID and momentum
++ **Parameters**:
+  - Int_t fMCID;
+  - Int_t fMCPDGCode;
+  - TVector3 fMCMomentum;
++ **Getter**:
+  - Int_t GetMCID()
+  - Int_t GetMCPDGCode()
+  - TVector3 GetMCMomentum()
+ID coresponds to the position index in TClonesArray(PrimaryTrack).
+
+### Reco ID and momentum
++ **Parameters**:
+  - Int_t fRecoID;
+  - TVector3 fRecoMomentum;
++ **Getter**:
+  - Int_t GetRecoID()
+  - TVector3 GetRecoMomentum()
+ID coresponds to the position index in TClonesArray(STTrack).
+
+### Example macro for reading data
+```c++
+TChain *tree = new TChain("cbmsim")
+tree -> AddFile("...")
+
+TClonesArray *array = nullptr;
+tree -> SetBranchAddress("STMCRecoMatching", &array);
+
+for (auto iEvent = 0; iEvent < tree -> GetEntries(); iEvent++) {
+  tree -> GetEntry(iEvent);
+  for (Int_t i = 0; i < array -> GetEntries(); i++) {
+    auto matching = (STMCRecoMatching *) array -> At(i);
+    
+    ...
+  }
+}
+```
