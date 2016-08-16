@@ -4,7 +4,7 @@ _STMCTruthTask_ compare and match MC and reconstructed tracks. It simply compare
 Macro for running this task is run_reco_mc.C
 
 ## STMCRecoMatching
-_STMCRecoMatching_ is format of out put from _STMCTruthTask_. Each one of _STMCRecoMatching_ will have MC and reco IDs if they are matched. Only one of ID will be set if they are not matched.
+_STMCRecoMatching_ is container class of output from _STMCTruthTask_ and contain MC and reco information. Only one of the information will be set if they are not matched.
 
 All momentum units are [MeV/c].
 
