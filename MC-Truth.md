@@ -1,5 +1,8 @@
 ## STMCTruthTask
-_STMCTruthTask_ compare and match MC and reconstructed tracks. It simply compare the momentum direction(unit) vector of MC and reco by inner product. In each iteration it checks among the all combination of MC and reco, if the inner product value is smaller than {.001, .002, .003, .004, .006, .008, .01, .015, .02, .03, .04, 06, .08, .1} and set as matched if it is. The data is saved in format of _STMCRecoMatching_.
+_STMCTruthTask_ compare and match MC("PrimaryTrack") and reconstructed("STTrack") tracks. It simply compare the momentum direction(unit) vector of MC and reco by inner product. In each iteration it checks among the all combination of MC and reco, if the inner product value is smaller than {.001, .002, .003, .004, .006, .008, .01, .015, .02, .03, .04, 06, .08, .1} and set as matched if it is. The data is saved in format of _STMCRecoMatching_.
+
+Note that reco tracks correspond to reco tracks **FROM THE REACTION VERTEX**.
+This means we will have no reco tracks to compare with MC, if the vertex is not found in the event.
 
 Macro for running this task is run_reco_mc.C
 
