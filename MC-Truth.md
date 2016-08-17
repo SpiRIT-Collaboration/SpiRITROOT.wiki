@@ -47,8 +47,8 @@ ID coresponds to the position index in TClonesArray(STTrack).
  
 ## Example macro for reading data
 ```c++
-TChain *tree = new TChain("cbmsim")
-tree -> AddFile("...")
+TChain *tree = new TChain("cbmsim");
+tree -> AddFile("...");
 
 TClonesArray *array = nullptr;
 tree -> SetBranchAddress("STMCRecoMatching", &array);
