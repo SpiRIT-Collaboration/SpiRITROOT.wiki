@@ -13,9 +13,9 @@
 Decode raw data from CoBo into frame by frame and arrange those to the data to SπRIT format according to mapping and pedestal data.
 This will be kept updated by Genie as the data structure is modified not only by GET team but also by Baba-san.
 
-### Input
+### < Input
   - Raw data.
-### Output
+### > Output
   - **Class:** TClonesArray of [STRawEvent](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STRawEvent.hh) (only 0th position of TClonesArray is used)
   - **Branch name:** "STRawEvent"
   - **Set persistence:** SetPersistence(true/false)
@@ -27,10 +27,10 @@ This task will go through rawData to see if this is collision event or active ta
 
 TPC will be divided into 4 section through z. section-1(0<=layer<28), section-2(28<=layer<56), section-3(56<=layer<74), section-4(74<=layer<112). If charge-1 > charge-2 > charge-3 > charge-4, then the event is identified as collision event. But by default this function is not active now(2017.4.27). To set this, 
 
-### Input
+### < Input
   - **Class:** TClonesArray of [STRawEvent](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STRawEvent.hh) (only 0th position of TClonesArray is used)
   - **Branch name:** "STRawEvent"
-### Output
+### > Output
   - **Class:** [STEventHeader](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STEventHeader.hh)
   - **Branch name:** "STEventHeader"
   - **Set persistence:** SetPersistence(true/false)
@@ -39,13 +39,12 @@ TPC will be divided into 4 section through z. section-1(0<=layer<28), section-2(
 
 # 3. STPSAETask
 
-Pulse Shape Analysis. Find hits from each pads by class STPSAFastFit. Hit threshold can be set by **SetThreshold()** function. Multi thread is used to handle large number of pads. The number of thread can be changed from [SpiRITROOT/reco/STGlobal.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/reco/STGlobal.hh) -> 
-`#define NUMTHREAD 12`. Recompilation is needed if this number is changed.
+Pulse Shape Analysis. Find hits from each pads by class STPSAFastFit. Hit threshold can be set by **SetThreshold()** function. Multi thread is used to handle large number of pads. The number of thread can be changed from [SpiRITROOT/reco/STGlobal.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/reco/STGlobal.hh); `#define NUMTHREAD 12`. Recompilation is needed if this number is changed.
 
-### Input
+### < Input
   - **Class:** TClonesArray of [STRawEvent](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STRawEvent.hh) (only 0th position of TClonesArray is used)
   - **Branch name:** "STRawEvent"
-### Output
+### > Output
   - **Class:** TClonesArray of [STHit](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STHit.hh)
   - **Branch name:** "STHit"
   - **Set persistence:** SetPersistence(true/false)
@@ -61,14 +60,14 @@ Clustering option can be set by **SetClusteringOption(Int_t option)**:
 - **option 1**: cluster by every 24 mm along the track
 - **option 2**: cluster by layer/row (default)
 
-### Input
+### < Input
   - **Class:** TClonesArray of [STHit](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STHit.hh)
   - **Branch name:** "STHit"
-### Output 1
+### > Output 1
   - **Class:** TClonesArray of [STHelixTrack](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STHelixTrack.hh)
   - **Branch name:** "STHelixTrack"
   - **Set persistence:** SetPersistence(true/false)
-### Output 2
+### > Output 2
   - **Class:** TClonesArray of [STHitCluster](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STHitCluster.hh)
   - **Branch name:** "STHitCluster"
   - **Set persistence:** SetClusterPersistence(true/false)
@@ -91,19 +90,19 @@ It is optional to use field map. Currently(2017.4.27), using field map is not st
 If BDC root file is available, this can be used to constrain vertex position. Set by **STGenfitPIDTask::SetBDCFile("BDC-FILE-PATH")**
 
 
-### Input
+### < Input
   - **Class:** TClonesArray of [STHelixTrack](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STHelixTrack.hh)
   - **Branch name:** "STHelixTrack"
 
-### Output 1
+### > Output 1
   - **Class:** TClonesArray of [STRecoTrackCandList](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STRecoTrackCandList.hh)
   - **Branch name:** "STCandList"
   - **Set persistence:** SetListPersistence(true/false)
-### Output 2
+### > Output 2
   - **Class:** TClonesArray of [STRecoTrack](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STRecoTrack.hh)
   - **Branch name:** "STRecoTrack"
   - **Set persistence:** SetPersistence(true/false)
-### Output 3
+### > Output 3
   - **Class:** TClonesArray of [STVertex](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STVertex.hh)
   - **Branch name:** "STVertex"
   - **Set persistence:** SetClusterPersistence(true/false) (same with STRecoTrack branch)
