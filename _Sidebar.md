@@ -8,6 +8,9 @@
    - [Use gainCalibrationMacro](How-to-use-gainCalibrationMacro)
    - [Use pedestalMacro](How-to-use-pedestalMacro)
    - [Online Viewer](Procedures for Commissioning Run)
+- Reconstruction
+   - [Task List](Reconstruction-Task-List)
+   - [[Mapping]]
 - Analysis
    - [Start Analysis](How-to-start-analysis)
    - [STTrack](STTrack)
@@ -31,9 +34,6 @@
       - [Avalanche Task](Avalanche-Task)
    - [[Gas properties]]
    - [[Parameters]]
-- Reconstruction
-   - [Task List](Reconstruction-Task-List)
-   - [[Mapping]]
 - Event Display
    - [Writting Macro](Event-Display-Macro)
 - Before Current Version
