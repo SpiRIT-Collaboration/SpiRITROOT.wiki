@@ -36,7 +36,7 @@ For example, momentum and mean of dE/dx can be called by
 TVector3 momentum = track -> GetMomentum();
 Double_t dedx = track -> GetdEdxWithCut(0, 1);
 ```
-See [STTrack](About-STTrack) for more.
+See [STRecoTrack](About-STRecoTrack) for more.
 
 #### STVertex
 See [STVertex.hh](https://github.com/SpiRIT-Collaboration/SpiRITROOT/blob/develop/format/STVertex.hh).
