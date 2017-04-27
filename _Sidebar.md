@@ -16,7 +16,6 @@
    - Reading Reco File
      - [[STRecoHeader]]
      - [[STRecoTrack and STVertex]]
-   - [Start Analysis](How-to-start-analysis)
    - [STTrack](STTrack)
    - [MC Truth](MC-Truth)
 - General
