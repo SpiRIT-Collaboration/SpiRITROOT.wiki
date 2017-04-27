@@ -15,7 +15,7 @@
    - [[Reconstruction Macro]]
    - Reading Reco File
      - [[STRecoHeader]]
-     - [[STRecoTrack and STVertex]]
+     - [[Reading Reco File]]
    - [STTrack](STTrack) (not used anymore)
    - [MC Truth](MC-Truth)
 - General
