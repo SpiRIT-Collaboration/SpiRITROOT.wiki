@@ -14,9 +14,9 @@
 - Analysis
    - [[Reconstruction Macro]]
    - Reading Reco File
-     - [[File name convension]]
+     - [[File Name]]
      - [[STRecoHeader]]
-     - [[Reading cbmsim Tree]]
+     - [[Reading cbmsim]]
    - [[STRecoTrack]]
    - [STTrack](STTrack) (use no more)
    - [MC Truth](MC-Truth)
