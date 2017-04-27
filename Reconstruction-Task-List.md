@@ -1,8 +1,8 @@
-- 1. [STDecoderTask](https://github.com/SpiRIT-Collaboration/SpiRITROOT/wiki/Reconstruction-Task-List#1-stdecodertask)
-- 2. [STEventPreviewTask](https://github.com/SpiRIT-Collaboration/SpiRITROOT/wiki/Reconstruction-Task-List#1-steventpreviewtask)
-- 3. [STPSAETask](https://github.com/SpiRIT-Collaboration/SpiRITROOT/wiki/Reconstruction-Task-List#1-stpsaetask)
-- 4. [STHelixTrackingTask](https://github.com/SpiRIT-Collaboration/SpiRITROOT/wiki/Reconstruction-Task-List#1-sthelixtrackingtask)
-- 5. [STGenfitPIDTask](https://github.com/SpiRIT-Collaboration/SpiRITROOT/wiki/Reconstruction-Task-List#1-stgenfitpidtask)
+1. [STDecoderTask](https://github.com/SpiRIT-Collaboration/SpiRITROOT/wiki/Reconstruction-Task-List#1-stdecodertask)
+2. [STEventPreviewTask](https://github.com/SpiRIT-Collaboration/SpiRITROOT/wiki/Reconstruction-Task-List#2-steventpreviewtask)
+3. [STPSAETask](https://github.com/SpiRIT-Collaboration/SpiRITROOT/wiki/Reconstruction-Task-List#3-stpsaetask)
+4. [STHelixTrackingTask](https://github.com/SpiRIT-Collaboration/SpiRITROOT/wiki/Reconstruction-Task-List#4-sthelixtrackingtask)
+5. [STGenfitPIDTask](https://github.com/SpiRIT-Collaboration/SpiRITROOT/wiki/Reconstruction-Task-List#5-stgenfitpidtask)
 
 # 1. STDecoderTask
 
