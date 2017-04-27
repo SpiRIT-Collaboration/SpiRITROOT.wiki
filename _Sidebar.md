@@ -14,8 +14,8 @@
 - Analysis
    - [[Reconstruction Macro]]
    - Reading Reco File
-     - [[Run Header]]
-     - [[Event Header]]
+     - [[STRecoHeader]]
+     - [[STEventHeader]]
      - [[STRecoTrack and STVertex]]
    - [Start Analysis](How-to-start-analysis)
    - [STTrack](STTrack)
