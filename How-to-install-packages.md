@@ -67,7 +67,7 @@ In case of CentOS only repository information is different.
    * libbz2-dev
    * libxml2-dev
 
-The installation process takes up a lot of memory space. If your machine has less than 16 GB of memory, tt is recommended that you replace "ld" with "gold" using the following commands,
+The installation process takes up a lot of memory space. If your machine has less than 16 GB of memory, it is recommended that you replace "ld" with "gold" using the following commands,
 
        update-alternatives --install "/usr/bin/ld" "ld" "/usr/bin/ld.gold" 20
        update-alternatives --install "/usr/bin/ld" "ld" "/usr/bin/ld.bfd" 10
