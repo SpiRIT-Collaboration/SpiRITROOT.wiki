@@ -141,15 +141,26 @@ After installing Xcode for the first time, you have to install the command line 
 
 ## SπRITROOT
    1. Clone SπRITROOT package repository from GitHub.
-      * git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/SpiRITROOT.git SpiRITROOT
+      ```console
+      git clone https://**YOURGITHUBID**@github.com/SpiRIT-Collaboration/SpiRITROOT.git SpiRITROOT
+      ```
    1. Make a build directory inside **SpiRITROOT** directory.
-      * cd SpiRITROOT
-      * mkdir build
-   1. Go into the build directory and run cmake. You may encounter the same compiler error as in FairRoot case. Apply the same method in that case. Please set the command in square parentheses if you have any error message related to the compiler. For example, in most cases for Linux, you should type **g++** in **TYPEHERE** placeholder.
-      * cd build
-      * cmake ../ [-DCMAKE_CXX_COMPILER=TYPEHERE] [-DCMAKE_C_COMPILER=TYPEHERE]
+      ```console
+      cd SpiRITROOT
+      mkdir build
+      ```
+   1. Go into the build directory and run cmake. You may encounter the same compiler error as in FairRoot case. Apply the same method in that case. Please set the command in square parentheses if you have any error message related to the compiler. For example, in most cases for Linux, you should type ``g++`` in "``TYPEHERE``" placeholder.
+      ```console
+      cd build
+      cmake ../ [-DCMAKE_CXX_COMPILER=TYPEHERE] [-DCMAKE_C_COMPILER=TYPEHERE]
+      ``
    1. After done configuration with cmake, type make.
-      * make -j
+      ```console
+      make -j4
+      ```
+      The `-j4` is optional; `4` means we want to make with four parallel processes.
    1. Source config.sh file in build folder.
-      * source config.sh
+      ```console
+      source config.sh
+      ```
    1. The last command will load all the environmental variables of SπRITROOT. If the compilation of the package will be done without an error, all the libraries are available in ROOT.
