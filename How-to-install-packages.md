@@ -109,13 +109,14 @@ After installing Xcode for the first time, you have to install the command line 
       * **/ENTER/YOUR/INSTALLATION/DIRECTORY** -> Enter [ Installation directory ]
       * 2 -> Enter \[ 2) Yes ] (Path confirmation)
    1. Adding the following lines in ~/.bashrc ( ~/.bash_profile for Mac ) will automatically load all that needed.
-
+```
         export SIMPATH=/TYPE/YOUR/INSTALLATION/DIRECTORY
         export PATH=$PATH:$SIMPATH/bin
         export MANPATH=$MANPATH:$SIMPATH/share
         export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$SIMPATH/lib
         source $SIMPATH/share/Geant4-10.1.0/geant4make/geant4make.sh
         source $SIMPATH/bin/thisroot.sh
+```
 
 ## FairRoot
    1. Clone FairRoot package repository from GitHub.
